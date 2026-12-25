@@ -1,0 +1,29 @@
+{
+  "rows": 7043,
+  "columns": 21,
+  "churn_rate": 0.2653698707936959,
+  "explicit_missing_values": 0,
+  "blank_total_charges": 11,
+  "blank_total_charges_max_tenure": 0,
+  "duplicate_customer_ids": 0,
+  "repeated_profiles_ignoring_id": 40,
+  "profiles_with_conflicting_churn": 18,
+  "iqr_outliers": {
+    "tenure": 0,
+    "monthly_charges": 0,
+    "total_charges": 0
+  },
+  "corr_total_charges_vs_tenure_x_monthly": 0.9995598572867934,
+  "customer_ids_shared_between_splits": 0,
+  "test_profiles_also_in_development": 12,
+  "split_rows": {
+    "train": 4225,
+    "validation": 1409,
+    "test": 1409
+  },
+  "split_churn_rate": {
+    "train": 0.26532544378698225,
+    "validation": 0.2654364797728886,
+    "test": 0.2654364797728886
+  }
+}

@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+*.egg-info/
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets: never commit
+.streamlit/secrets.toml
+.env
+
+# Model binaries: only the reviewed .skops artifact is tracked
+*.pkl
+*.pickle
+*.joblib
+
+# Customer uploads and scored output
+uploads/
+outputs/
+*_scored.csv
+*churn_predictions*.csv
