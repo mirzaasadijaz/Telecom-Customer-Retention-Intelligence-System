@@ -1,0 +1,222 @@
+{
+  "selected_model": "Logistic regression",
+  "threshold": 0.29,
+  "threshold_rule": "highest validation threshold with recall >= 0.75",
+  "validation_by_model_at_0.5": {
+    "Logistic regression": {
+      "threshold": 0.5,
+      "accuracy": 0.8062455642299503,
+      "precision": 0.6711864406779661,
+      "recall": 0.5294117647058824,
+      "f1": 0.5919282511210763,
+      "predicted_churn_rate": 0.2093683463449255,
+      "tn": 938,
+      "fp": 97,
+      "fn": 176,
+      "tp": 198,
+      "roc_auc": 0.8417073548787104,
+      "average_precision": 0.65477925281671,
+      "brier": 0.13598125710381587
+    },
+    "Logistic regression (class-weighted)": {
+      "threshold": 0.5,
+      "accuracy": 0.7494677075940384,
+      "precision": 0.518783542039356,
+      "recall": 0.7754010695187166,
+      "f1": 0.6216505894962486,
+      "predicted_churn_rate": 0.39673527324343505,
+      "tn": 766,
+      "fp": 269,
+      "fn": 84,
+      "tp": 290,
+      "roc_auc": 0.842004443411093,
+      "average_precision": 0.6548840723048042,
+      "brier": 0.16377935804408467
+    },
+    "Existing random forest": {
+      "threshold": 0.5,
+      "accuracy": 0.7863733144073811,
+      "precision": 0.631768953068592,
+      "recall": 0.4679144385026738,
+      "f1": 0.5376344086021505,
+      "predicted_churn_rate": 0.19659332860184528,
+      "tn": 933,
+      "fp": 102,
+      "fn": 199,
+      "tp": 175,
+      "roc_auc": 0.8173977627941822,
+      "average_precision": 0.602584467195851,
+      "brier": 0.1464671453422476
+    },
+    "Random forest (tuned)": {
+      "threshold": 0.5,
+      "accuracy": 0.7984386089425124,
+      "precision": 0.67578125,
+      "recall": 0.4625668449197861,
+      "f1": 0.5492063492063493,
+      "predicted_churn_rate": 0.1816891412349184,
+      "tn": 952,
+      "fp": 83,
+      "fn": 201,
+      "tp": 173,
+      "roc_auc": 0.8367059340205121,
+      "average_precision": 0.6415824047507825,
+      "brier": 0.13792081774932968
+    },
+    "Histogram gradient boosting": {
+      "threshold": 0.5,
+      "accuracy": 0.8048261178140526,
+      "precision": 0.6736842105263158,
+      "recall": 0.5133689839572193,
+      "f1": 0.582701062215478,
+      "predicted_churn_rate": 0.20227111426543648,
+      "tn": 942,
+      "fp": 93,
+      "fn": 182,
+      "tp": 192,
+      "roc_auc": 0.8386305510346431,
+      "average_precision": 0.649056908389603,
+      "brier": 0.136820425914148
+    },
+    "LightGBM": {
+      "threshold": 0.5,
+      "accuracy": 0.8062455642299503,
+      "precision": 0.6810035842293907,
+      "recall": 0.5080213903743316,
+      "f1": 0.5819295558958653,
+      "predicted_churn_rate": 0.1980127750177431,
+      "tn": 946,
+      "fp": 89,
+      "fn": 184,
+      "tp": 190,
+      "roc_auc": 0.8386680100235088,
+      "average_precision": 0.6498242512301411,
+      "brier": 0.13696850661326612
+    }
+  },
+  "validation_selected": {
+    "threshold": 0.29,
+    "accuracy": 0.7622427253371186,
+    "precision": 0.5371428571428571,
+    "recall": 0.7540106951871658,
+    "f1": 0.6273637374860956,
+    "predicted_churn_rate": 0.37260468417317244,
+    "tn": 792,
+    "fp": 243,
+    "fn": 92,
+    "tp": 282,
+    "roc_auc": 0.8417073548787104,
+    "average_precision": 0.65477925281671,
+    "brier": 0.13598125710381587
+  },
+  "test": {
+    "majority_baseline": {
+      "accuracy": 0.7345635202271115,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "predicted_churn_rate": 0.0,
+      "tn": 1035,
+      "fp": 0,
+      "fn": 374,
+      "tp": 0
+    },
+    "existing_model_at_0.5": {
+      "threshold": 0.5,
+      "accuracy": 0.7877927608232789,
+      "precision": 0.6271186440677966,
+      "recall": 0.4946524064171123,
+      "f1": 0.5530642750373692,
+      "predicted_churn_rate": 0.2093683463449255,
+      "tn": 925,
+      "fp": 110,
+      "fn": 189,
+      "tp": 185,
+      "roc_auc": 0.8228499832080394,
+      "average_precision": 0.6100709723414189,
+      "brier": 0.14597274448365982
+    },
+    "selected_model_at_0.5": {
+      "threshold": 0.5,
+      "accuracy": 0.8048261178140526,
+      "precision": 0.6633663366336634,
+      "recall": 0.5374331550802139,
+      "f1": 0.5937961595273265,
+      "predicted_churn_rate": 0.2150461320085167,
+      "tn": 933,
+      "fp": 102,
+      "fn": 173,
+      "tp": 201,
+      "roc_auc": 0.8484951819990184,
+      "average_precision": 0.6661468896830686,
+      "brier": 0.13439883714334797
+    },
+    "selected_model_at_threshold": {
+      "threshold": 0.29,
+      "accuracy": 0.7551454932576295,
+      "precision": 0.5264116575591985,
+      "recall": 0.7727272727272727,
+      "f1": 0.6262188515709642,
+      "predicted_churn_rate": 0.38963804116394607,
+      "tn": 775,
+      "fp": 260,
+      "fn": 85,
+      "tp": 289,
+      "roc_auc": 0.8484951819990184,
+      "average_precision": 0.6661468896830686,
+      "brier": 0.13439883714334797
+    },
+    "ci95_selected_model_at_threshold": {
+      "accuracy": [
+        0.7324343506032647,
+        0.7764371894960965
+      ],
+      "precision": [
+        0.4838694316436252,
+        0.5663613648717364
+      ],
+      "recall": [
+        0.7280162709783053,
+        0.8137856456763635
+      ],
+      "f1": [
+        0.5884989858012171,
+        0.660369368187811
+      ],
+      "roc_auc": [
+        0.8258680209316671,
+        0.8689086253082213
+      ],
+      "average_precision": [
+        0.614444127281778,
+        0.7144978103238601
+      ]
+    },
+    "ci95_difference_vs_existing_model": {
+      "accuracy": [
+        -0.0553584102200142,
+        -0.009936124911284594
+      ],
+      "precision": [
+        -0.1441406630831526,
+        -0.06166181718058191
+      ],
+      "recall": [
+        0.22979627354627352,
+        0.32876896946423956
+      ],
+      "f1": [
+        0.03362936278810008,
+        0.11497345435578527
+      ],
+      "roc_auc": [
+        0.013556448222667803,
+        0.03851670566902877
+      ],
+      "average_precision": [
+        0.025927077690212682,
+        0.08479458263793414
+      ]
+    }
+  }
+}

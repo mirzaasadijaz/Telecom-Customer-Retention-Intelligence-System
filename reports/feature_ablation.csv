@@ -1,0 +1,7 @@
+feature_set,logistic_cv_average_precision,logistic_se,boosting_cv_average_precision,boosting_se
+Original columns,0.666857,0.007332,0.668728,0.005954
+Original without gender,0.667468,0.007283,0.66831,0.005613
+Original + log tenure,0.680432,0.00664,0.668728,0.005954
+"Selected (log tenure, no gender, no total charges)",0.681629,0.006807,0.671018,0.004934
+Selected without monthly charges,0.681513,0.006748,0.670508,0.006072
+Selected + average spend + add-on count,0.681293,0.006599,0.667233,0.006097

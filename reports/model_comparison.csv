@@ -1,0 +1,7 @@
+model,complexity_order,cv_average_precision,cv_average_precision_se,cv_roc_auc,settings_tried,best_settings
+Logistic regression,0,0.681629,0.006807,0.853554,6,C=1.0
+Logistic regression (class-weighted),1,0.680474,0.006829,0.853284,6,C=1.0
+Existing random forest,2,0.629649,0.005637,0.829952,1,fixed
+Random forest (tuned),3,0.671577,0.005408,0.849603,12,"class_weight=None, max_features=sqrt, min_samples_leaf=15"
+Histogram gradient boosting,4,0.671018,0.004934,0.849211,8,"learning_rate=0.06, max_iter=100, max_leaf_nodes=6"
+LightGBM,5,0.671733,0.005434,0.849415,8,"learning_rate=0.03, n_estimators=200, num_leaves=6"

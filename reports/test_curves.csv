@@ -1,0 +1,2006 @@
+model,curve,x,y
+Logistic regression,roc,0.0,0.0
+Logistic regression,roc,0.0,0.002674
+Logistic regression,roc,0.0,0.024064
+Logistic regression,roc,0.000966,0.024064
+Logistic regression,roc,0.000966,0.026738
+Logistic regression,roc,0.001932,0.026738
+Logistic regression,roc,0.001932,0.05615
+Logistic regression,roc,0.002899,0.05615
+Logistic regression,roc,0.002899,0.058824
+Logistic regression,roc,0.003865,0.058824
+Logistic regression,roc,0.003865,0.085561
+Logistic regression,roc,0.005797,0.085561
+Logistic regression,roc,0.005797,0.104278
+Logistic regression,roc,0.007729,0.104278
+Logistic regression,roc,0.007729,0.112299
+Logistic regression,roc,0.008696,0.114973
+Logistic regression,roc,0.008696,0.136364
+Logistic regression,roc,0.009662,0.136364
+Logistic regression,roc,0.009662,0.141711
+Logistic regression,roc,0.011594,0.141711
+Logistic regression,roc,0.011594,0.147059
+Logistic regression,roc,0.013527,0.147059
+Logistic regression,roc,0.013527,0.203209
+Logistic regression,roc,0.014493,0.203209
+Logistic regression,roc,0.014493,0.208556
+Logistic regression,roc,0.015459,0.208556
+Logistic regression,roc,0.015459,0.237968
+Logistic regression,roc,0.017391,0.237968
+Logistic regression,roc,0.017391,0.243316
+Logistic regression,roc,0.019324,0.243316
+Logistic regression,roc,0.019324,0.245989
+Logistic regression,roc,0.02029,0.245989
+Logistic regression,roc,0.02029,0.259358
+Logistic regression,roc,0.022222,0.259358
+Logistic regression,roc,0.022222,0.262032
+Logistic regression,roc,0.024155,0.262032
+Logistic regression,roc,0.024155,0.275401
+Logistic regression,roc,0.026087,0.275401
+Logistic regression,roc,0.026087,0.28877
+Logistic regression,roc,0.029952,0.28877
+Logistic regression,roc,0.029952,0.291444
+Logistic regression,roc,0.033816,0.291444
+Logistic regression,roc,0.033816,0.304813
+Logistic regression,roc,0.034783,0.304813
+Logistic regression,roc,0.034783,0.31016
+Logistic regression,roc,0.039614,0.31016
+Logistic regression,roc,0.039614,0.318182
+Logistic regression,roc,0.041546,0.318182
+Logistic regression,roc,0.041546,0.326203
+Logistic regression,roc,0.042512,0.326203
+Logistic regression,roc,0.042512,0.34492
+Logistic regression,roc,0.044444,0.34492
+Logistic regression,roc,0.044444,0.352941
+Logistic regression,roc,0.045411,0.352941
+Logistic regression,roc,0.045411,0.358289
+Logistic regression,roc,0.046377,0.358289
+Logistic regression,roc,0.046377,0.360963
+Logistic regression,roc,0.050242,0.360963
+Logistic regression,roc,0.050242,0.363636
+Logistic regression,roc,0.051208,0.363636
+Logistic regression,roc,0.051208,0.374332
+Logistic regression,roc,0.052174,0.374332
+Logistic regression,roc,0.052174,0.377005
+Logistic regression,roc,0.054106,0.377005
+Logistic regression,roc,0.054106,0.390374
+Logistic regression,roc,0.056039,0.390374
+Logistic regression,roc,0.056039,0.403743
+Logistic regression,roc,0.057005,0.403743
+Logistic regression,roc,0.057005,0.406417
+Logistic regression,roc,0.059903,0.406417
+Logistic regression,roc,0.059903,0.409091
+Logistic regression,roc,0.06087,0.409091
+Logistic regression,roc,0.06087,0.417112
+Logistic regression,roc,0.063768,0.417112
+Logistic regression,roc,0.063768,0.425134
+Logistic regression,roc,0.064734,0.425134
+Logistic regression,roc,0.064734,0.427807
+Logistic regression,roc,0.0657,0.427807
+Logistic regression,roc,0.0657,0.433155
+Logistic regression,roc,0.068599,0.433155
+Logistic regression,roc,0.068599,0.438503
+Logistic regression,roc,0.069565,0.438503
+Logistic regression,roc,0.069565,0.441176
+Logistic regression,roc,0.070531,0.441176
+Logistic regression,roc,0.070531,0.446524
+Logistic regression,roc,0.071498,0.446524
+Logistic regression,roc,0.071498,0.449198
+Logistic regression,roc,0.072464,0.449198
+Logistic regression,roc,0.072464,0.454545
+Logistic regression,roc,0.074396,0.454545
+Logistic regression,roc,0.074396,0.459893
+Logistic regression,roc,0.075362,0.459893
+Logistic regression,roc,0.075362,0.462567
+Logistic regression,roc,0.076329,0.462567
+Logistic regression,roc,0.076329,0.470588
+Logistic regression,roc,0.077295,0.470588
+Logistic regression,roc,0.077295,0.475936
+Logistic regression,roc,0.080193,0.475936
+Logistic regression,roc,0.080193,0.486631
+Logistic regression,roc,0.083092,0.486631
+Logistic regression,roc,0.083092,0.5
+Logistic regression,roc,0.084058,0.5
+Logistic regression,roc,0.084058,0.502674
+Logistic regression,roc,0.08599,0.502674
+Logistic regression,roc,0.08599,0.505348
+Logistic regression,roc,0.086957,0.505348
+Logistic regression,roc,0.086957,0.510695
+Logistic regression,roc,0.087923,0.510695
+Logistic regression,roc,0.087923,0.516043
+Logistic regression,roc,0.088889,0.516043
+Logistic regression,roc,0.088889,0.524064
+Logistic regression,roc,0.089855,0.524064
+Logistic regression,roc,0.089855,0.532086
+Logistic regression,roc,0.091787,0.532086
+Logistic regression,roc,0.091787,0.534759
+Logistic regression,roc,0.094686,0.534759
+Logistic regression,roc,0.094686,0.537433
+Logistic regression,roc,0.102415,0.537433
+Logistic regression,roc,0.102415,0.542781
+Logistic regression,roc,0.103382,0.542781
+Logistic regression,roc,0.103382,0.550802
+Logistic regression,roc,0.10628,0.550802
+Logistic regression,roc,0.10628,0.558824
+Logistic regression,roc,0.107246,0.558824
+Logistic regression,roc,0.107246,0.564171
+Logistic regression,roc,0.110145,0.564171
+Logistic regression,roc,0.110145,0.569519
+Logistic regression,roc,0.113043,0.569519
+Logistic regression,roc,0.113043,0.57754
+Logistic regression,roc,0.118841,0.57754
+Logistic regression,roc,0.118841,0.585561
+Logistic regression,roc,0.122705,0.585561
+Logistic regression,roc,0.122705,0.588235
+Logistic regression,roc,0.123671,0.588235
+Logistic regression,roc,0.123671,0.593583
+Logistic regression,roc,0.129469,0.593583
+Logistic regression,roc,0.129469,0.596257
+Logistic regression,roc,0.132367,0.596257
+Logistic regression,roc,0.132367,0.59893
+Logistic regression,roc,0.135266,0.59893
+Logistic regression,roc,0.135266,0.606952
+Logistic regression,roc,0.137198,0.606952
+Logistic regression,roc,0.137198,0.609626
+Logistic regression,roc,0.138164,0.609626
+Logistic regression,roc,0.138164,0.612299
+Logistic regression,roc,0.140097,0.612299
+Logistic regression,roc,0.140097,0.614973
+Logistic regression,roc,0.141063,0.614973
+Logistic regression,roc,0.141063,0.617647
+Logistic regression,roc,0.142029,0.617647
+Logistic regression,roc,0.142029,0.620321
+Logistic regression,roc,0.144928,0.620321
+Logistic regression,roc,0.144928,0.622995
+Logistic regression,roc,0.145894,0.622995
+Logistic regression,roc,0.145894,0.625668
+Logistic regression,roc,0.14686,0.625668
+Logistic regression,roc,0.14686,0.628342
+Logistic regression,roc,0.148792,0.628342
+Logistic regression,roc,0.148792,0.631016
+Logistic regression,roc,0.150725,0.631016
+Logistic regression,roc,0.150725,0.63369
+Logistic regression,roc,0.152657,0.63369
+Logistic regression,roc,0.152657,0.636364
+Logistic regression,roc,0.154589,0.636364
+Logistic regression,roc,0.154589,0.641711
+Logistic regression,roc,0.158454,0.641711
+Logistic regression,roc,0.158454,0.644385
+Logistic regression,roc,0.162319,0.644385
+Logistic regression,roc,0.162319,0.647059
+Logistic regression,roc,0.164251,0.647059
+Logistic regression,roc,0.164251,0.652406
+Logistic regression,roc,0.166184,0.652406
+Logistic regression,roc,0.166184,0.660428
+Logistic regression,roc,0.168116,0.660428
+Logistic regression,roc,0.168116,0.663102
+Logistic regression,roc,0.171014,0.663102
+Logistic regression,roc,0.171014,0.665775
+Logistic regression,roc,0.171981,0.665775
+Logistic regression,roc,0.171981,0.673797
+Logistic regression,roc,0.174879,0.673797
+Logistic regression,roc,0.174879,0.679144
+Logistic regression,roc,0.177778,0.679144
+Logistic regression,roc,0.177778,0.692513
+Logistic regression,roc,0.178744,0.692513
+Logistic regression,roc,0.178744,0.695187
+Logistic regression,roc,0.186473,0.695187
+Logistic regression,roc,0.186473,0.703209
+Logistic regression,roc,0.18744,0.703209
+Logistic regression,roc,0.18744,0.705882
+Logistic regression,roc,0.188406,0.705882
+Logistic regression,roc,0.188406,0.708556
+Logistic regression,roc,0.190338,0.708556
+Logistic regression,roc,0.190338,0.713904
+Logistic regression,roc,0.192271,0.713904
+Logistic regression,roc,0.192271,0.716578
+Logistic regression,roc,0.195169,0.716578
+Logistic regression,roc,0.195169,0.719251
+Logistic regression,roc,0.196135,0.719251
+Logistic regression,roc,0.196135,0.724599
+Logistic regression,roc,0.197101,0.724599
+Logistic regression,roc,0.197101,0.73262
+Logistic regression,roc,0.198068,0.73262
+Logistic regression,roc,0.198068,0.737968
+Logistic regression,roc,0.200966,0.737968
+Logistic regression,roc,0.200966,0.740642
+Logistic regression,roc,0.201932,0.740642
+Logistic regression,roc,0.201932,0.743316
+Logistic regression,roc,0.205797,0.743316
+Logistic regression,roc,0.205797,0.745989
+Logistic regression,roc,0.206763,0.745989
+Logistic regression,roc,0.206763,0.748663
+Logistic regression,roc,0.208696,0.748663
+Logistic regression,roc,0.208696,0.751337
+Logistic regression,roc,0.213527,0.751337
+Logistic regression,roc,0.213527,0.754011
+Logistic regression,roc,0.215459,0.754011
+Logistic regression,roc,0.215459,0.759358
+Logistic regression,roc,0.218357,0.759358
+Logistic regression,roc,0.218357,0.762032
+Logistic regression,roc,0.219324,0.762032
+Logistic regression,roc,0.219324,0.764706
+Logistic regression,roc,0.228986,0.764706
+Logistic regression,roc,0.228986,0.76738
+Logistic regression,roc,0.230918,0.76738
+Logistic regression,roc,0.230918,0.770053
+Logistic regression,roc,0.249275,0.770053
+Logistic regression,roc,0.249275,0.772727
+Logistic regression,roc,0.25314,0.772727
+Logistic regression,roc,0.25314,0.775401
+Logistic regression,roc,0.254106,0.775401
+Logistic regression,roc,0.254106,0.778075
+Logistic regression,roc,0.266667,0.778075
+Logistic regression,roc,0.266667,0.780749
+Logistic regression,roc,0.267633,0.780749
+Logistic regression,roc,0.267633,0.783422
+Logistic regression,roc,0.271498,0.783422
+Logistic regression,roc,0.271498,0.786096
+Logistic regression,roc,0.277295,0.786096
+Logistic regression,roc,0.277295,0.78877
+Logistic regression,roc,0.278261,0.78877
+Logistic regression,roc,0.278261,0.791444
+Logistic regression,roc,0.281159,0.791444
+Logistic regression,roc,0.281159,0.794118
+Logistic regression,roc,0.282126,0.796791
+Logistic regression,roc,0.282126,0.799465
+Logistic regression,roc,0.287923,0.799465
+Logistic regression,roc,0.287923,0.802139
+Logistic regression,roc,0.298551,0.802139
+Logistic regression,roc,0.298551,0.807487
+Logistic regression,roc,0.300483,0.807487
+Logistic regression,roc,0.300483,0.81016
+Logistic regression,roc,0.302415,0.81016
+Logistic regression,roc,0.302415,0.812834
+Logistic regression,roc,0.303382,0.812834
+Logistic regression,roc,0.303382,0.815508
+Logistic regression,roc,0.305314,0.815508
+Logistic regression,roc,0.305314,0.820856
+Logistic regression,roc,0.316908,0.820856
+Logistic regression,roc,0.316908,0.823529
+Logistic regression,roc,0.321739,0.823529
+Logistic regression,roc,0.321739,0.826203
+Logistic regression,roc,0.322705,0.826203
+Logistic regression,roc,0.322705,0.831551
+Logistic regression,roc,0.325604,0.831551
+Logistic regression,roc,0.325604,0.836898
+Logistic regression,roc,0.32657,0.836898
+Logistic regression,roc,0.32657,0.842246
+Logistic regression,roc,0.335266,0.842246
+Logistic regression,roc,0.335266,0.84492
+Logistic regression,roc,0.336232,0.84492
+Logistic regression,roc,0.336232,0.847594
+Logistic regression,roc,0.344928,0.847594
+Logistic regression,roc,0.344928,0.850267
+Logistic regression,roc,0.347826,0.850267
+Logistic regression,roc,0.347826,0.852941
+Logistic regression,roc,0.349758,0.852941
+Logistic regression,roc,0.349758,0.86631
+Logistic regression,roc,0.351691,0.86631
+Logistic regression,roc,0.351691,0.868984
+Logistic regression,roc,0.354589,0.868984
+Logistic regression,roc,0.354589,0.871658
+Logistic regression,roc,0.355556,0.871658
+Logistic regression,roc,0.355556,0.874332
+Logistic regression,roc,0.361353,0.874332
+Logistic regression,roc,0.361353,0.877005
+Logistic regression,roc,0.368116,0.877005
+Logistic regression,roc,0.368116,0.887701
+Logistic regression,roc,0.371014,0.887701
+Logistic regression,roc,0.371014,0.890374
+Logistic regression,roc,0.385507,0.890374
+Logistic regression,roc,0.385507,0.893048
+Logistic regression,roc,0.390338,0.893048
+Logistic regression,roc,0.390338,0.895722
+Logistic regression,roc,0.397101,0.895722
+Logistic regression,roc,0.397101,0.90107
+Logistic regression,roc,0.400966,0.90107
+Logistic regression,roc,0.400966,0.903743
+Logistic regression,roc,0.401932,0.903743
+Logistic regression,roc,0.401932,0.906417
+Logistic regression,roc,0.417391,0.906417
+Logistic regression,roc,0.417391,0.914439
+Logistic regression,roc,0.418357,0.914439
+Logistic regression,roc,0.418357,0.919786
+Logistic regression,roc,0.436715,0.919786
+Logistic regression,roc,0.436715,0.92246
+Logistic regression,roc,0.438647,0.92246
+Logistic regression,roc,0.438647,0.927807
+Logistic regression,roc,0.44058,0.927807
+Logistic regression,roc,0.44058,0.930481
+Logistic regression,roc,0.441546,0.930481
+Logistic regression,roc,0.441546,0.933155
+Logistic regression,roc,0.476329,0.933155
+Logistic regression,roc,0.476329,0.935829
+Logistic regression,roc,0.478261,0.935829
+Logistic regression,roc,0.478261,0.938503
+Logistic regression,roc,0.481159,0.938503
+Logistic regression,roc,0.481159,0.94385
+Logistic regression,roc,0.483092,0.94385
+Logistic regression,roc,0.483092,0.946524
+Logistic regression,roc,0.491787,0.946524
+Logistic regression,roc,0.491787,0.951872
+Logistic regression,roc,0.496618,0.951872
+Logistic regression,roc,0.496618,0.954545
+Logistic regression,roc,0.521739,0.954545
+Logistic regression,roc,0.521739,0.957219
+Logistic regression,roc,0.537198,0.957219
+Logistic regression,roc,0.537198,0.959893
+Logistic regression,roc,0.538164,0.959893
+Logistic regression,roc,0.538164,0.962567
+Logistic regression,roc,0.543961,0.962567
+Logistic regression,roc,0.543961,0.965241
+Logistic regression,roc,0.576812,0.965241
+Logistic regression,roc,0.576812,0.967914
+Logistic regression,roc,0.581643,0.967914
+Logistic regression,roc,0.581643,0.970588
+Logistic regression,roc,0.593237,0.970588
+Logistic regression,roc,0.593237,0.973262
+Logistic regression,roc,0.596135,0.973262
+Logistic regression,roc,0.596135,0.975936
+Logistic regression,roc,0.597101,0.975936
+Logistic regression,roc,0.597101,0.97861
+Logistic regression,roc,0.611594,0.97861
+Logistic regression,roc,0.611594,0.981283
+Logistic regression,roc,0.617391,0.981283
+Logistic regression,roc,0.617391,0.983957
+Logistic regression,roc,0.64058,0.983957
+Logistic regression,roc,0.64058,0.986631
+Logistic regression,roc,0.67343,0.986631
+Logistic regression,roc,0.67343,0.989305
+Logistic regression,roc,0.700483,0.989305
+Logistic regression,roc,0.700483,0.991979
+Logistic regression,roc,0.733333,0.991979
+Logistic regression,roc,0.733333,0.994652
+Logistic regression,roc,0.843478,0.994652
+Logistic regression,roc,0.843478,0.997326
+Logistic regression,roc,0.973913,0.997326
+Logistic regression,roc,0.975845,0.997326
+Logistic regression,roc,0.980676,0.997326
+Logistic regression,roc,0.980676,1.0
+Logistic regression,roc,1.0,1.0
+Logistic regression,pr,1.0,0.265436
+Logistic regression,pr,1.0,0.265625
+Logistic regression,pr,1.0,0.265814
+Logistic regression,pr,1.0,0.266003
+Logistic regression,pr,1.0,0.266192
+Logistic regression,pr,1.0,0.266382
+Logistic regression,pr,1.0,0.266572
+Logistic regression,pr,1.0,0.266762
+Logistic regression,pr,1.0,0.266952
+Logistic regression,pr,1.0,0.267143
+Logistic regression,pr,1.0,0.267334
+Logistic regression,pr,1.0,0.267525
+Logistic regression,pr,1.0,0.267717
+Logistic regression,pr,1.0,0.267908
+Logistic regression,pr,1.0,0.2681
+Logistic regression,pr,1.0,0.268293
+Logistic regression,pr,1.0,0.268485
+Logistic regression,pr,1.0,0.268678
+Logistic regression,pr,1.0,0.268871
+Logistic regression,pr,1.0,0.269065
+Logistic regression,pr,1.0,0.269258
+Logistic regression,pr,0.997326,0.268732
+Logistic regression,pr,0.997326,0.268926
+Logistic regression,pr,0.997326,0.26912
+Logistic regression,pr,0.997326,0.269314
+Logistic regression,pr,0.997326,0.269509
+Logistic regression,pr,0.997326,0.269704
+Logistic regression,pr,0.997326,0.270094
+Logistic regression,pr,0.997326,0.27029
+Logistic regression,pr,0.997326,0.270486
+Logistic regression,pr,0.997326,0.270682
+Logistic regression,pr,0.997326,0.270879
+Logistic regression,pr,0.997326,0.271076
+Logistic regression,pr,0.997326,0.271273
+Logistic regression,pr,0.997326,0.27147
+Logistic regression,pr,0.997326,0.271668
+Logistic regression,pr,0.997326,0.271866
+Logistic regression,pr,0.997326,0.272064
+Logistic regression,pr,0.997326,0.272263
+Logistic regression,pr,0.997326,0.272462
+Logistic regression,pr,0.997326,0.272661
+Logistic regression,pr,0.997326,0.27286
+Logistic regression,pr,0.997326,0.27306
+Logistic regression,pr,0.997326,0.27326
+Logistic regression,pr,0.997326,0.27346
+Logistic regression,pr,0.997326,0.273661
+Logistic regression,pr,0.997326,0.273862
+Logistic regression,pr,0.997326,0.274063
+Logistic regression,pr,0.997326,0.274265
+Logistic regression,pr,0.997326,0.274467
+Logistic regression,pr,0.997326,0.274669
+Logistic regression,pr,0.997326,0.274871
+Logistic regression,pr,0.997326,0.275074
+Logistic regression,pr,0.997326,0.275277
+Logistic regression,pr,0.997326,0.27548
+Logistic regression,pr,0.997326,0.275684
+Logistic regression,pr,0.997326,0.275888
+Logistic regression,pr,0.997326,0.276092
+Logistic regression,pr,0.997326,0.276296
+Logistic regression,pr,0.997326,0.276501
+Logistic regression,pr,0.997326,0.276706
+Logistic regression,pr,0.997326,0.276912
+Logistic regression,pr,0.997326,0.277117
+Logistic regression,pr,0.997326,0.277323
+Logistic regression,pr,0.997326,0.27753
+Logistic regression,pr,0.997326,0.277736
+Logistic regression,pr,0.997326,0.277943
+Logistic regression,pr,0.997326,0.278151
+Logistic regression,pr,0.997326,0.278358
+Logistic regression,pr,0.997326,0.278566
+Logistic regression,pr,0.997326,0.278774
+Logistic regression,pr,0.997326,0.278983
+Logistic regression,pr,0.997326,0.279192
+Logistic regression,pr,0.997326,0.279401
+Logistic regression,pr,0.997326,0.27961
+Logistic regression,pr,0.997326,0.27982
+Logistic regression,pr,0.997326,0.28003
+Logistic regression,pr,0.997326,0.28024
+Logistic regression,pr,0.997326,0.280451
+Logistic regression,pr,0.997326,0.280662
+Logistic regression,pr,0.997326,0.280873
+Logistic regression,pr,0.997326,0.281085
+Logistic regression,pr,0.997326,0.281297
+Logistic regression,pr,0.997326,0.281509
+Logistic regression,pr,0.997326,0.281722
+Logistic regression,pr,0.997326,0.281935
+Logistic regression,pr,0.997326,0.282148
+Logistic regression,pr,0.997326,0.282362
+Logistic regression,pr,0.997326,0.282576
+Logistic regression,pr,0.997326,0.28279
+Logistic regression,pr,0.997326,0.283005
+Logistic regression,pr,0.997326,0.283219
+Logistic regression,pr,0.997326,0.283435
+Logistic regression,pr,0.997326,0.28365
+Logistic regression,pr,0.997326,0.283866
+Logistic regression,pr,0.997326,0.284082
+Logistic regression,pr,0.997326,0.284299
+Logistic regression,pr,0.997326,0.284516
+Logistic regression,pr,0.997326,0.284733
+Logistic regression,pr,0.997326,0.28495
+Logistic regression,pr,0.997326,0.285168
+Logistic regression,pr,0.997326,0.285386
+Logistic regression,pr,0.997326,0.285605
+Logistic regression,pr,0.997326,0.285824
+Logistic regression,pr,0.997326,0.286043
+Logistic regression,pr,0.997326,0.286262
+Logistic regression,pr,0.997326,0.286482
+Logistic regression,pr,0.997326,0.286703
+Logistic regression,pr,0.997326,0.286923
+Logistic regression,pr,0.997326,0.287144
+Logistic regression,pr,0.997326,0.287365
+Logistic regression,pr,0.997326,0.287587
+Logistic regression,pr,0.997326,0.287809
+Logistic regression,pr,0.997326,0.288031
+Logistic regression,pr,0.997326,0.288253
+Logistic regression,pr,0.997326,0.288476
+Logistic regression,pr,0.997326,0.2887
+Logistic regression,pr,0.997326,0.288923
+Logistic regression,pr,0.997326,0.289147
+Logistic regression,pr,0.997326,0.289372
+Logistic regression,pr,0.997326,0.289596
+Logistic regression,pr,0.997326,0.289821
+Logistic regression,pr,0.997326,0.290047
+Logistic regression,pr,0.997326,0.290272
+Logistic regression,pr,0.997326,0.290498
+Logistic regression,pr,0.997326,0.290725
+Logistic regression,pr,0.997326,0.290952
+Logistic regression,pr,0.997326,0.291179
+Logistic regression,pr,0.997326,0.291406
+Logistic regression,pr,0.997326,0.291634
+Logistic regression,pr,0.997326,0.291862
+Logistic regression,pr,0.997326,0.292091
+Logistic regression,pr,0.997326,0.29232
+Logistic regression,pr,0.997326,0.292549
+Logistic regression,pr,0.997326,0.292779
+Logistic regression,pr,0.997326,0.293009
+Logistic regression,pr,0.997326,0.293239
+Logistic regression,pr,0.997326,0.29347
+Logistic regression,pr,0.997326,0.293701
+Logistic regression,pr,0.997326,0.293932
+Logistic regression,pr,0.997326,0.294164
+Logistic regression,pr,0.997326,0.294396
+Logistic regression,pr,0.997326,0.294629
+Logistic regression,pr,0.997326,0.294862
+Logistic regression,pr,0.997326,0.295095
+Logistic regression,pr,0.997326,0.295329
+Logistic regression,pr,0.997326,0.295563
+Logistic regression,pr,0.997326,0.295797
+Logistic regression,pr,0.997326,0.296032
+Logistic regression,pr,0.997326,0.296267
+Logistic regression,pr,0.997326,0.296502
+Logistic regression,pr,0.997326,0.296738
+Logistic regression,pr,0.997326,0.296975
+Logistic regression,pr,0.997326,0.297211
+Logistic regression,pr,0.997326,0.297448
+Logistic regression,pr,0.997326,0.297686
+Logistic regression,pr,0.997326,0.297923
+Logistic regression,pr,0.997326,0.298161
+Logistic regression,pr,0.997326,0.2984
+Logistic regression,pr,0.997326,0.298639
+Logistic regression,pr,0.997326,0.298878
+Logistic regression,pr,0.997326,0.299118
+Logistic regression,pr,0.997326,0.299358
+Logistic regression,pr,0.994652,0.298795
+Logistic regression,pr,0.994652,0.299035
+Logistic regression,pr,0.994652,0.299276
+Logistic regression,pr,0.994652,0.299517
+Logistic regression,pr,0.994652,0.299758
+Logistic regression,pr,0.994652,0.3
+Logistic regression,pr,0.994652,0.300242
+Logistic regression,pr,0.994652,0.300485
+Logistic regression,pr,0.994652,0.300728
+Logistic regression,pr,0.994652,0.300971
+Logistic regression,pr,0.994652,0.301215
+Logistic regression,pr,0.994652,0.301459
+Logistic regression,pr,0.994652,0.301703
+Logistic regression,pr,0.994652,0.301948
+Logistic regression,pr,0.994652,0.302193
+Logistic regression,pr,0.994652,0.302439
+Logistic regression,pr,0.994652,0.302685
+Logistic regression,pr,0.994652,0.302932
+Logistic regression,pr,0.994652,0.303178
+Logistic regression,pr,0.994652,0.303426
+Logistic regression,pr,0.994652,0.303673
+Logistic regression,pr,0.994652,0.303922
+Logistic regression,pr,0.994652,0.30417
+Logistic regression,pr,0.994652,0.304419
+Logistic regression,pr,0.994652,0.304668
+Logistic regression,pr,0.994652,0.304918
+Logistic regression,pr,0.994652,0.305168
+Logistic regression,pr,0.994652,0.305419
+Logistic regression,pr,0.994652,0.30567
+Logistic regression,pr,0.994652,0.305921
+Logistic regression,pr,0.994652,0.306173
+Logistic regression,pr,0.994652,0.306425
+Logistic regression,pr,0.994652,0.306678
+Logistic regression,pr,0.994652,0.306931
+Logistic regression,pr,0.994652,0.307184
+Logistic regression,pr,0.994652,0.307438
+Logistic regression,pr,0.994652,0.307692
+Logistic regression,pr,0.994652,0.307947
+Logistic regression,pr,0.994652,0.308202
+Logistic regression,pr,0.994652,0.308458
+Logistic regression,pr,0.994652,0.308714
+Logistic regression,pr,0.994652,0.30897
+Logistic regression,pr,0.994652,0.309227
+Logistic regression,pr,0.994652,0.309484
+Logistic regression,pr,0.994652,0.309742
+Logistic regression,pr,0.994652,0.31
+Logistic regression,pr,0.994652,0.310259
+Logistic regression,pr,0.994652,0.310518
+Logistic regression,pr,0.994652,0.310777
+Logistic regression,pr,0.994652,0.311037
+Logistic regression,pr,0.994652,0.311297
+Logistic regression,pr,0.994652,0.311558
+Logistic regression,pr,0.994652,0.311819
+Logistic regression,pr,0.994652,0.312081
+Logistic regression,pr,0.994652,0.312343
+Logistic regression,pr,0.994652,0.312605
+Logistic regression,pr,0.994652,0.312868
+Logistic regression,pr,0.994652,0.313131
+Logistic regression,pr,0.994652,0.313395
+Logistic regression,pr,0.994652,0.313659
+Logistic regression,pr,0.994652,0.313924
+Logistic regression,pr,0.994652,0.314189
+Logistic regression,pr,0.994652,0.314455
+Logistic regression,pr,0.994652,0.314721
+Logistic regression,pr,0.994652,0.314987
+Logistic regression,pr,0.994652,0.315254
+Logistic regression,pr,0.994652,0.315522
+Logistic regression,pr,0.994652,0.315789
+Logistic regression,pr,0.994652,0.316058
+Logistic regression,pr,0.994652,0.316327
+Logistic regression,pr,0.994652,0.316596
+Logistic regression,pr,0.994652,0.316865
+Logistic regression,pr,0.994652,0.317136
+Logistic regression,pr,0.994652,0.317406
+Logistic regression,pr,0.994652,0.317677
+Logistic regression,pr,0.994652,0.317949
+Logistic regression,pr,0.994652,0.318221
+Logistic regression,pr,0.994652,0.318493
+Logistic regression,pr,0.994652,0.318766
+Logistic regression,pr,0.994652,0.319039
+Logistic regression,pr,0.994652,0.319313
+Logistic regression,pr,0.994652,0.319588
+Logistic regression,pr,0.994652,0.319862
+Logistic regression,pr,0.994652,0.320138
+Logistic regression,pr,0.994652,0.320413
+Logistic regression,pr,0.994652,0.32069
+Logistic regression,pr,0.994652,0.320966
+Logistic regression,pr,0.994652,0.321244
+Logistic regression,pr,0.994652,0.321521
+Logistic regression,pr,0.994652,0.321799
+Logistic regression,pr,0.994652,0.322078
+Logistic regression,pr,0.994652,0.322357
+Logistic regression,pr,0.994652,0.322637
+Logistic regression,pr,0.994652,0.322917
+Logistic regression,pr,0.994652,0.323197
+Logistic regression,pr,0.994652,0.323478
+Logistic regression,pr,0.994652,0.32376
+Logistic regression,pr,0.994652,0.324042
+Logistic regression,pr,0.994652,0.324324
+Logistic regression,pr,0.994652,0.324607
+Logistic regression,pr,0.994652,0.324891
+Logistic regression,pr,0.994652,0.325175
+Logistic regression,pr,0.994652,0.325459
+Logistic regression,pr,0.994652,0.325744
+Logistic regression,pr,0.994652,0.32603
+Logistic regression,pr,0.994652,0.326316
+Logistic regression,pr,0.994652,0.326602
+Logistic regression,pr,0.994652,0.326889
+Logistic regression,pr,0.994652,0.327177
+Logistic regression,pr,0.994652,0.327465
+Logistic regression,pr,0.994652,0.327753
+Logistic regression,pr,0.994652,0.328042
+Logistic regression,pr,0.994652,0.328332
+Logistic regression,pr,0.994652,0.328622
+Logistic regression,pr,0.994652,0.328912
+Logistic regression,pr,0.991979,0.328319
+Logistic regression,pr,0.991979,0.328609
+Logistic regression,pr,0.991979,0.328901
+Logistic regression,pr,0.991979,0.329193
+Logistic regression,pr,0.991979,0.329485
+Logistic regression,pr,0.991979,0.329778
+Logistic regression,pr,0.991979,0.330071
+Logistic regression,pr,0.991979,0.330365
+Logistic regression,pr,0.991979,0.33066
+Logistic regression,pr,0.991979,0.330955
+Logistic regression,pr,0.991979,0.33125
+Logistic regression,pr,0.991979,0.331546
+Logistic regression,pr,0.991979,0.331843
+Logistic regression,pr,0.991979,0.33214
+Logistic regression,pr,0.991979,0.332437
+Logistic regression,pr,0.991979,0.332735
+Logistic regression,pr,0.991979,0.333034
+Logistic regression,pr,0.991979,0.333333
+Logistic regression,pr,0.991979,0.333633
+Logistic regression,pr,0.991979,0.333933
+Logistic regression,pr,0.991979,0.334234
+Logistic regression,pr,0.991979,0.334536
+Logistic regression,pr,0.991979,0.334838
+Logistic regression,pr,0.991979,0.33514
+Logistic regression,pr,0.991979,0.335443
+Logistic regression,pr,0.991979,0.335747
+Logistic regression,pr,0.991979,0.336051
+Logistic regression,pr,0.991979,0.336355
+Logistic regression,pr,0.991979,0.336661
+Logistic regression,pr,0.991979,0.336966
+Logistic regression,pr,0.991979,0.337273
+Logistic regression,pr,0.991979,0.33758
+Logistic regression,pr,0.991979,0.337887
+Logistic regression,pr,0.991979,0.338195
+Logistic regression,pr,0.991979,0.338504
+Logistic regression,pr,0.989305,0.3379
+Logistic regression,pr,0.989305,0.338208
+Logistic regression,pr,0.989305,0.338518
+Logistic regression,pr,0.989305,0.338828
+Logistic regression,pr,0.989305,0.339138
+Logistic regression,pr,0.989305,0.33945
+Logistic regression,pr,0.989305,0.339761
+Logistic regression,pr,0.989305,0.340074
+Logistic regression,pr,0.989305,0.340386
+Logistic regression,pr,0.989305,0.3407
+Logistic regression,pr,0.989305,0.341014
+Logistic regression,pr,0.989305,0.341328
+Logistic regression,pr,0.989305,0.341644
+Logistic regression,pr,0.989305,0.341959
+Logistic regression,pr,0.989305,0.342276
+Logistic regression,pr,0.989305,0.342593
+Logistic regression,pr,0.989305,0.34291
+Logistic regression,pr,0.989305,0.343228
+Logistic regression,pr,0.989305,0.343547
+Logistic regression,pr,0.989305,0.343866
+Logistic regression,pr,0.989305,0.344186
+Logistic regression,pr,0.989305,0.344507
+Logistic regression,pr,0.989305,0.344828
+Logistic regression,pr,0.989305,0.345149
+Logistic regression,pr,0.989305,0.345472
+Logistic regression,pr,0.989305,0.345794
+Logistic regression,pr,0.989305,0.346118
+Logistic regression,pr,0.989305,0.346442
+Logistic regression,pr,0.989305,0.346767
+Logistic regression,pr,0.986631,0.346154
+Logistic regression,pr,0.986631,0.346479
+Logistic regression,pr,0.986631,0.346805
+Logistic regression,pr,0.986631,0.347131
+Logistic regression,pr,0.986631,0.347458
+Logistic regression,pr,0.986631,0.347785
+Logistic regression,pr,0.986631,0.348113
+Logistic regression,pr,0.986631,0.348442
+Logistic regression,pr,0.986631,0.348771
+Logistic regression,pr,0.986631,0.349101
+Logistic regression,pr,0.986631,0.349432
+Logistic regression,pr,0.986631,0.349763
+Logistic regression,pr,0.986631,0.350095
+Logistic regression,pr,0.986631,0.350427
+Logistic regression,pr,0.986631,0.35076
+Logistic regression,pr,0.986631,0.351094
+Logistic regression,pr,0.986631,0.351429
+Logistic regression,pr,0.986631,0.351764
+Logistic regression,pr,0.986631,0.352099
+Logistic regression,pr,0.986631,0.352436
+Logistic regression,pr,0.986631,0.352772
+Logistic regression,pr,0.986631,0.35311
+Logistic regression,pr,0.986631,0.353448
+Logistic regression,pr,0.986631,0.353787
+Logistic regression,pr,0.986631,0.354127
+Logistic regression,pr,0.986631,0.354467
+Logistic regression,pr,0.986631,0.354808
+Logistic regression,pr,0.986631,0.355149
+Logistic regression,pr,0.986631,0.355491
+Logistic regression,pr,0.986631,0.355834
+Logistic regression,pr,0.986631,0.356178
+Logistic regression,pr,0.986631,0.356522
+Logistic regression,pr,0.986631,0.356867
+Logistic regression,pr,0.986631,0.357212
+Logistic regression,pr,0.986631,0.357558
+Logistic regression,pr,0.983957,0.356935
+Logistic regression,pr,0.983957,0.357282
+Logistic regression,pr,0.983957,0.357629
+Logistic regression,pr,0.983957,0.357977
+Logistic regression,pr,0.983957,0.358325
+Logistic regression,pr,0.983957,0.358674
+Logistic regression,pr,0.983957,0.359024
+Logistic regression,pr,0.983957,0.359375
+Logistic regression,pr,0.983957,0.359726
+Logistic regression,pr,0.983957,0.360078
+Logistic regression,pr,0.983957,0.360431
+Logistic regression,pr,0.983957,0.360784
+Logistic regression,pr,0.983957,0.361138
+Logistic regression,pr,0.983957,0.361493
+Logistic regression,pr,0.983957,0.361849
+Logistic regression,pr,0.983957,0.362205
+Logistic regression,pr,0.983957,0.362562
+Logistic regression,pr,0.983957,0.362919
+Logistic regression,pr,0.983957,0.363277
+Logistic regression,pr,0.983957,0.363636
+Logistic regression,pr,0.983957,0.363996
+Logistic regression,pr,0.983957,0.364356
+Logistic regression,pr,0.983957,0.364718
+Logistic regression,pr,0.983957,0.365079
+Logistic regression,pr,0.983957,0.365442
+Logistic regression,pr,0.981283,0.364811
+Logistic regression,pr,0.981283,0.365174
+Logistic regression,pr,0.981283,0.365538
+Logistic regression,pr,0.981283,0.365902
+Logistic regression,pr,0.981283,0.366267
+Logistic regression,pr,0.981283,0.366633
+Logistic regression,pr,0.981283,0.367
+Logistic regression,pr,0.97861,0.366366
+Logistic regression,pr,0.97861,0.366733
+Logistic regression,pr,0.97861,0.367101
+Logistic regression,pr,0.97861,0.36747
+Logistic regression,pr,0.97861,0.367839
+Logistic regression,pr,0.97861,0.368209
+Logistic regression,pr,0.97861,0.36858
+Logistic regression,pr,0.97861,0.368952
+Logistic regression,pr,0.97861,0.369324
+Logistic regression,pr,0.97861,0.369697
+Logistic regression,pr,0.97861,0.370071
+Logistic regression,pr,0.97861,0.370445
+Logistic regression,pr,0.97861,0.370821
+Logistic regression,pr,0.97861,0.371197
+Logistic regression,pr,0.97861,0.371574
+Logistic regression,pr,0.97861,0.371951
+Logistic regression,pr,0.975936,0.371312
+Logistic regression,pr,0.975936,0.37169
+Logistic regression,pr,0.973262,0.37105
+Logistic regression,pr,0.973262,0.371429
+Logistic regression,pr,0.973262,0.371808
+Logistic regression,pr,0.973262,0.372188
+Logistic regression,pr,0.970588,0.371546
+Logistic regression,pr,0.970588,0.371926
+Logistic regression,pr,0.970588,0.372308
+Logistic regression,pr,0.970588,0.37269
+Logistic regression,pr,0.970588,0.373073
+Logistic regression,pr,0.970588,0.373457
+Logistic regression,pr,0.970588,0.373841
+Logistic regression,pr,0.970588,0.374227
+Logistic regression,pr,0.970588,0.374613
+Logistic regression,pr,0.970588,0.375
+Logistic regression,pr,0.970588,0.375388
+Logistic regression,pr,0.970588,0.375776
+Logistic regression,pr,0.970588,0.376166
+Logistic regression,pr,0.967914,0.375519
+Logistic regression,pr,0.967914,0.375909
+Logistic regression,pr,0.967914,0.376299
+Logistic regression,pr,0.967914,0.376691
+Logistic regression,pr,0.967914,0.377083
+Logistic regression,pr,0.967914,0.377477
+Logistic regression,pr,0.965241,0.376827
+Logistic regression,pr,0.965241,0.37722
+Logistic regression,pr,0.965241,0.377615
+Logistic regression,pr,0.965241,0.37801
+Logistic regression,pr,0.965241,0.378407
+Logistic regression,pr,0.965241,0.378804
+Logistic regression,pr,0.965241,0.379202
+Logistic regression,pr,0.965241,0.3796
+Logistic regression,pr,0.965241,0.38
+Logistic regression,pr,0.965241,0.3804
+Logistic regression,pr,0.965241,0.380802
+Logistic regression,pr,0.965241,0.381204
+Logistic regression,pr,0.965241,0.381607
+Logistic regression,pr,0.965241,0.382011
+Logistic regression,pr,0.965241,0.382415
+Logistic regression,pr,0.965241,0.382821
+Logistic regression,pr,0.965241,0.383227
+Logistic regression,pr,0.965241,0.383634
+Logistic regression,pr,0.965241,0.384043
+Logistic regression,pr,0.965241,0.384452
+Logistic regression,pr,0.965241,0.384861
+Logistic regression,pr,0.965241,0.385272
+Logistic regression,pr,0.965241,0.385684
+Logistic regression,pr,0.965241,0.386096
+Logistic regression,pr,0.965241,0.38651
+Logistic regression,pr,0.965241,0.386924
+Logistic regression,pr,0.965241,0.387339
+Logistic regression,pr,0.965241,0.387755
+Logistic regression,pr,0.965241,0.388172
+Logistic regression,pr,0.965241,0.38859
+Logistic regression,pr,0.965241,0.389009
+Logistic regression,pr,0.965241,0.389428
+Logistic regression,pr,0.965241,0.389849
+Logistic regression,pr,0.965241,0.39027
+Logistic regression,pr,0.965241,0.390693
+Logistic regression,pr,0.962567,0.390033
+Logistic regression,pr,0.962567,0.390456
+Logistic regression,pr,0.962567,0.390879
+Logistic regression,pr,0.962567,0.391304
+Logistic regression,pr,0.962567,0.39173
+Logistic regression,pr,0.962567,0.392157
+Logistic regression,pr,0.962567,0.392585
+Logistic regression,pr,0.959893,0.391921
+Logistic regression,pr,0.959893,0.39235
+Logistic regression,pr,0.957219,0.391685
+Logistic regression,pr,0.957219,0.392114
+Logistic regression,pr,0.957219,0.392544
+Logistic regression,pr,0.957219,0.392975
+Logistic regression,pr,0.957219,0.393407
+Logistic regression,pr,0.957219,0.393839
+Logistic regression,pr,0.957219,0.394273
+Logistic regression,pr,0.957219,0.394708
+Logistic regression,pr,0.957219,0.395143
+Logistic regression,pr,0.957219,0.39558
+Logistic regression,pr,0.957219,0.396018
+Logistic regression,pr,0.957219,0.396456
+Logistic regression,pr,0.957219,0.396896
+Logistic regression,pr,0.957219,0.397336
+Logistic regression,pr,0.957219,0.397778
+Logistic regression,pr,0.957219,0.39822
+Logistic regression,pr,0.957219,0.398664
+Logistic regression,pr,0.954545,0.397993
+Logistic regression,pr,0.954545,0.398438
+Logistic regression,pr,0.954545,0.398883
+Logistic regression,pr,0.954545,0.399329
+Logistic regression,pr,0.954545,0.399776
+Logistic regression,pr,0.954545,0.400224
+Logistic regression,pr,0.954545,0.400673
+Logistic regression,pr,0.954545,0.401124
+Logistic regression,pr,0.954545,0.401575
+Logistic regression,pr,0.954545,0.402027
+Logistic regression,pr,0.954545,0.40248
+Logistic regression,pr,0.954545,0.402935
+Logistic regression,pr,0.954545,0.40339
+Logistic regression,pr,0.954545,0.403846
+Logistic regression,pr,0.954545,0.404304
+Logistic regression,pr,0.954545,0.404762
+Logistic regression,pr,0.954545,0.405221
+Logistic regression,pr,0.954545,0.405682
+Logistic regression,pr,0.954545,0.406143
+Logistic regression,pr,0.954545,0.406606
+Logistic regression,pr,0.954545,0.40707
+Logistic regression,pr,0.954545,0.407534
+Logistic regression,pr,0.954545,0.408
+Logistic regression,pr,0.954545,0.408467
+Logistic regression,pr,0.954545,0.408935
+Logistic regression,pr,0.954545,0.409404
+Logistic regression,pr,0.954545,0.409874
+Logistic regression,pr,0.951872,0.409195
+Logistic regression,pr,0.951872,0.409666
+Logistic regression,pr,0.951872,0.410138
+Logistic regression,pr,0.951872,0.410611
+Logistic regression,pr,0.951872,0.411085
+Logistic regression,pr,0.951872,0.411561
+Logistic regression,pr,0.949198,0.41088
+Logistic regression,pr,0.946524,0.410197
+Logistic regression,pr,0.946524,0.410673
+Logistic regression,pr,0.946524,0.41115
+Logistic regression,pr,0.946524,0.411628
+Logistic regression,pr,0.946524,0.412107
+Logistic regression,pr,0.946524,0.412587
+Logistic regression,pr,0.946524,0.413069
+Logistic regression,pr,0.946524,0.413551
+Logistic regression,pr,0.946524,0.414035
+Logistic regression,pr,0.946524,0.41452
+Logistic regression,pr,0.94385,0.413834
+Logistic regression,pr,0.94385,0.414319
+Logistic regression,pr,0.94385,0.414806
+Logistic regression,pr,0.941176,0.414118
+Logistic regression,pr,0.938503,0.413428
+Logistic regression,pr,0.938503,0.413915
+Logistic regression,pr,0.938503,0.414404
+Logistic regression,pr,0.938503,0.414894
+Logistic regression,pr,0.935829,0.414201
+Logistic regression,pr,0.935829,0.414692
+Logistic regression,pr,0.935829,0.415184
+Logistic regression,pr,0.933155,0.414489
+Logistic regression,pr,0.933155,0.414982
+Logistic regression,pr,0.933155,0.415476
+Logistic regression,pr,0.933155,0.415971
+Logistic regression,pr,0.933155,0.416468
+Logistic regression,pr,0.933155,0.416965
+Logistic regression,pr,0.933155,0.417464
+Logistic regression,pr,0.933155,0.417964
+Logistic regression,pr,0.933155,0.418465
+Logistic regression,pr,0.933155,0.418968
+Logistic regression,pr,0.933155,0.419471
+Logistic regression,pr,0.933155,0.419976
+Logistic regression,pr,0.933155,0.420482
+Logistic regression,pr,0.933155,0.420989
+Logistic regression,pr,0.933155,0.421498
+Logistic regression,pr,0.933155,0.422007
+Logistic regression,pr,0.933155,0.422518
+Logistic regression,pr,0.933155,0.42303
+Logistic regression,pr,0.933155,0.423544
+Logistic regression,pr,0.933155,0.424058
+Logistic regression,pr,0.933155,0.424574
+Logistic regression,pr,0.933155,0.425091
+Logistic regression,pr,0.933155,0.42561
+Logistic regression,pr,0.933155,0.426129
+Logistic regression,pr,0.933155,0.42665
+Logistic regression,pr,0.933155,0.427173
+Logistic regression,pr,0.933155,0.427696
+Logistic regression,pr,0.933155,0.428221
+Logistic regression,pr,0.933155,0.428747
+Logistic regression,pr,0.933155,0.429274
+Logistic regression,pr,0.933155,0.429803
+Logistic regression,pr,0.933155,0.430333
+Logistic regression,pr,0.933155,0.430864
+Logistic regression,pr,0.933155,0.431397
+Logistic regression,pr,0.933155,0.431931
+Logistic regression,pr,0.933155,0.432466
+Logistic regression,pr,0.933155,0.433002
+Logistic regression,pr,0.930481,0.432298
+Logistic regression,pr,0.930481,0.432836
+Logistic regression,pr,0.927807,0.43213
+Logistic regression,pr,0.927807,0.432668
+Logistic regression,pr,0.927807,0.433208
+Logistic regression,pr,0.925134,0.4325
+Logistic regression,pr,0.92246,0.43179
+Logistic regression,pr,0.92246,0.432331
+Logistic regression,pr,0.92246,0.432873
+Logistic regression,pr,0.919786,0.432161
+Logistic regression,pr,0.919786,0.432704
+Logistic regression,pr,0.919786,0.433249
+Logistic regression,pr,0.919786,0.433796
+Logistic regression,pr,0.919786,0.434343
+Logistic regression,pr,0.919786,0.434893
+Logistic regression,pr,0.919786,0.435443
+Logistic regression,pr,0.919786,0.435995
+Logistic regression,pr,0.919786,0.436548
+Logistic regression,pr,0.919786,0.437103
+Logistic regression,pr,0.919786,0.437659
+Logistic regression,pr,0.919786,0.438217
+Logistic regression,pr,0.919786,0.438776
+Logistic regression,pr,0.919786,0.439336
+Logistic regression,pr,0.919786,0.439898
+Logistic regression,pr,0.919786,0.440461
+Logistic regression,pr,0.919786,0.441026
+Logistic regression,pr,0.919786,0.441592
+Logistic regression,pr,0.919786,0.442159
+Logistic regression,pr,0.919786,0.442728
+Logistic regression,pr,0.917112,0.44201
+Logistic regression,pr,0.914439,0.44129
+Logistic regression,pr,0.914439,0.44186
+Logistic regression,pr,0.911765,0.441138
+Logistic regression,pr,0.909091,0.440415
+Logistic regression,pr,0.906417,0.439689
+Logistic regression,pr,0.906417,0.44026
+Logistic regression,pr,0.906417,0.440832
+Logistic regression,pr,0.906417,0.441406
+Logistic regression,pr,0.906417,0.441982
+Logistic regression,pr,0.906417,0.442559
+Logistic regression,pr,0.906417,0.443137
+Logistic regression,pr,0.906417,0.443717
+Logistic regression,pr,0.906417,0.444299
+Logistic regression,pr,0.906417,0.444882
+Logistic regression,pr,0.906417,0.445466
+Logistic regression,pr,0.906417,0.446053
+Logistic regression,pr,0.906417,0.44664
+Logistic regression,pr,0.906417,0.44723
+Logistic regression,pr,0.906417,0.44782
+Logistic regression,pr,0.906417,0.448413
+Logistic regression,pr,0.906417,0.449007
+Logistic regression,pr,0.903743,0.448276
+Logistic regression,pr,0.903743,0.448871
+Logistic regression,pr,0.90107,0.448138
+Logistic regression,pr,0.90107,0.448735
+Logistic regression,pr,0.90107,0.449333
+Logistic regression,pr,0.90107,0.449933
+Logistic regression,pr,0.90107,0.450535
+Logistic regression,pr,0.898396,0.449799
+Logistic regression,pr,0.895722,0.449062
+Logistic regression,pr,0.895722,0.449664
+Logistic regression,pr,0.895722,0.450269
+Logistic regression,pr,0.895722,0.450875
+Logistic regression,pr,0.895722,0.451482
+Logistic regression,pr,0.895722,0.452092
+Logistic regression,pr,0.895722,0.452703
+Logistic regression,pr,0.895722,0.453315
+Logistic regression,pr,0.893048,0.452575
+Logistic regression,pr,0.893048,0.453189
+Logistic regression,pr,0.893048,0.453804
+Logistic regression,pr,0.893048,0.454422
+Logistic regression,pr,0.893048,0.455041
+Logistic regression,pr,0.893048,0.455662
+Logistic regression,pr,0.890374,0.454918
+Logistic regression,pr,0.890374,0.45554
+Logistic regression,pr,0.890374,0.456164
+Logistic regression,pr,0.890374,0.45679
+Logistic regression,pr,0.890374,0.457418
+Logistic regression,pr,0.890374,0.458047
+Logistic regression,pr,0.890374,0.458678
+Logistic regression,pr,0.890374,0.45931
+Logistic regression,pr,0.890374,0.459945
+Logistic regression,pr,0.890374,0.460581
+Logistic regression,pr,0.890374,0.461219
+Logistic regression,pr,0.890374,0.461859
+Logistic regression,pr,0.890374,0.4625
+Logistic regression,pr,0.890374,0.463143
+Logistic regression,pr,0.890374,0.463788
+Logistic regression,pr,0.890374,0.464435
+Logistic regression,pr,0.887701,0.463687
+Logistic regression,pr,0.887701,0.464336
+Logistic regression,pr,0.887701,0.464986
+Logistic regression,pr,0.887701,0.465638
+Logistic regression,pr,0.885027,0.464888
+Logistic regression,pr,0.882353,0.464135
+Logistic regression,pr,0.879679,0.46338
+Logistic regression,pr,0.877005,0.462623
+Logistic regression,pr,0.877005,0.463277
+Logistic regression,pr,0.877005,0.463932
+Logistic regression,pr,0.877005,0.464589
+Logistic regression,pr,0.877005,0.465248
+Logistic regression,pr,0.877005,0.465909
+Logistic regression,pr,0.877005,0.466572
+Logistic regression,pr,0.877005,0.467236
+Logistic regression,pr,0.874332,0.466476
+Logistic regression,pr,0.874332,0.467143
+Logistic regression,pr,0.874332,0.467811
+Logistic regression,pr,0.874332,0.468481
+Logistic regression,pr,0.874332,0.469154
+Logistic regression,pr,0.874332,0.469828
+Logistic regression,pr,0.874332,0.470504
+Logistic regression,pr,0.871658,0.469741
+Logistic regression,pr,0.871658,0.470418
+Logistic regression,pr,0.868984,0.469653
+Logistic regression,pr,0.868984,0.470333
+Logistic regression,pr,0.868984,0.471014
+Logistic regression,pr,0.868984,0.471698
+Logistic regression,pr,0.86631,0.47093
+Logistic regression,pr,0.86631,0.471616
+Logistic regression,pr,0.86631,0.472303
+Logistic regression,pr,0.863636,0.471533
+Logistic regression,pr,0.860963,0.47076
+Logistic regression,pr,0.858289,0.469985
+Logistic regression,pr,0.855615,0.469208
+Logistic regression,pr,0.852941,0.468429
+Logistic regression,pr,0.852941,0.469118
+Logistic regression,pr,0.852941,0.469809
+Logistic regression,pr,0.850267,0.469027
+Logistic regression,pr,0.850267,0.469719
+Logistic regression,pr,0.850267,0.470414
+Logistic regression,pr,0.850267,0.471111
+Logistic regression,pr,0.847594,0.470326
+Logistic regression,pr,0.847594,0.471025
+Logistic regression,pr,0.847594,0.471726
+Logistic regression,pr,0.847594,0.472429
+Logistic regression,pr,0.847594,0.473134
+Logistic regression,pr,0.847594,0.473842
+Logistic regression,pr,0.847594,0.474551
+Logistic regression,pr,0.847594,0.475262
+Logistic regression,pr,0.847594,0.475976
+Logistic regression,pr,0.847594,0.476692
+Logistic regression,pr,0.84492,0.475904
+Logistic regression,pr,0.84492,0.476621
+Logistic regression,pr,0.842246,0.475831
+Logistic regression,pr,0.842246,0.476551
+Logistic regression,pr,0.842246,0.477273
+Logistic regression,pr,0.842246,0.477997
+Logistic regression,pr,0.842246,0.478723
+Logistic regression,pr,0.842246,0.479452
+Logistic regression,pr,0.842246,0.480183
+Logistic regression,pr,0.842246,0.480916
+Logistic regression,pr,0.842246,0.481651
+Logistic regression,pr,0.842246,0.482389
+Logistic regression,pr,0.839572,0.481595
+Logistic regression,pr,0.836898,0.480799
+Logistic regression,pr,0.836898,0.481538
+Logistic regression,pr,0.834225,0.48074
+Logistic regression,pr,0.831551,0.479938
+Logistic regression,pr,0.831551,0.48068
+Logistic regression,pr,0.831551,0.481424
+Logistic regression,pr,0.831551,0.482171
+Logistic regression,pr,0.828877,0.481366
+Logistic regression,pr,0.826203,0.48056
+Logistic regression,pr,0.826203,0.481308
+Logistic regression,pr,0.823529,0.480499
+Logistic regression,pr,0.823529,0.48125
+Logistic regression,pr,0.823529,0.482003
+Logistic regression,pr,0.823529,0.482759
+Logistic regression,pr,0.823529,0.483516
+Logistic regression,pr,0.823529,0.484277
+Logistic regression,pr,0.820856,0.483465
+Logistic regression,pr,0.820856,0.484227
+Logistic regression,pr,0.820856,0.484992
+Logistic regression,pr,0.820856,0.485759
+Logistic regression,pr,0.820856,0.486529
+Logistic regression,pr,0.820856,0.487302
+Logistic regression,pr,0.820856,0.488076
+Logistic regression,pr,0.820856,0.488854
+Logistic regression,pr,0.820856,0.489633
+Logistic regression,pr,0.820856,0.490415
+Logistic regression,pr,0.820856,0.4912
+Logistic regression,pr,0.820856,0.491987
+Logistic regression,pr,0.820856,0.492777
+Logistic regression,pr,0.818182,0.491961
+Logistic regression,pr,0.815508,0.491143
+Logistic regression,pr,0.815508,0.491935
+Logistic regression,pr,0.815508,0.49273
+Logistic regression,pr,0.812834,0.491909
+Logistic regression,pr,0.812834,0.492707
+Logistic regression,pr,0.81016,0.491883
+Logistic regression,pr,0.81016,0.492683
+Logistic regression,pr,0.81016,0.493485
+Logistic regression,pr,0.807487,0.492659
+Logistic regression,pr,0.807487,0.493464
+Logistic regression,pr,0.807487,0.494272
+Logistic regression,pr,0.804813,0.493443
+Logistic regression,pr,0.802139,0.492611
+Logistic regression,pr,0.802139,0.493421
+Logistic regression,pr,0.802139,0.494234
+Logistic regression,pr,0.802139,0.49505
+Logistic regression,pr,0.802139,0.495868
+Logistic regression,pr,0.802139,0.496689
+Logistic regression,pr,0.802139,0.497512
+Logistic regression,pr,0.802139,0.498339
+Logistic regression,pr,0.802139,0.499168
+Logistic regression,pr,0.802139,0.5
+Logistic regression,pr,0.802139,0.500835
+Logistic regression,pr,0.802139,0.501672
+Logistic regression,pr,0.799465,0.500838
+Logistic regression,pr,0.799465,0.501678
+Logistic regression,pr,0.799465,0.502521
+Logistic regression,pr,0.799465,0.503367
+Logistic regression,pr,0.799465,0.504216
+Logistic regression,pr,0.799465,0.505068
+Logistic regression,pr,0.799465,0.505922
+Logistic regression,pr,0.796791,0.505085
+Logistic regression,pr,0.794118,0.505102
+Logistic regression,pr,0.791444,0.504259
+Logistic regression,pr,0.791444,0.505119
+Logistic regression,pr,0.791444,0.505983
+Logistic regression,pr,0.791444,0.506849
+Logistic regression,pr,0.78877,0.506003
+Logistic regression,pr,0.78877,0.506873
+Logistic regression,pr,0.786096,0.506024
+Logistic regression,pr,0.786096,0.506897
+Logistic regression,pr,0.786096,0.507772
+Logistic regression,pr,0.786096,0.508651
+Logistic regression,pr,0.786096,0.509532
+Logistic regression,pr,0.786096,0.510417
+Logistic regression,pr,0.786096,0.511304
+Logistic regression,pr,0.783422,0.510453
+Logistic regression,pr,0.783422,0.511344
+Logistic regression,pr,0.783422,0.512238
+Logistic regression,pr,0.783422,0.513135
+Logistic regression,pr,0.783422,0.514035
+Logistic regression,pr,0.780749,0.513181
+Logistic regression,pr,0.780749,0.514085
+Logistic regression,pr,0.778075,0.513228
+Logistic regression,pr,0.778075,0.514134
+Logistic regression,pr,0.778075,0.515044
+Logistic regression,pr,0.778075,0.515957
+Logistic regression,pr,0.778075,0.516874
+Logistic regression,pr,0.778075,0.517794
+Logistic regression,pr,0.778075,0.518717
+Logistic regression,pr,0.778075,0.519643
+Logistic regression,pr,0.778075,0.520572
+Logistic regression,pr,0.778075,0.521505
+Logistic regression,pr,0.778075,0.522442
+Logistic regression,pr,0.778075,0.523381
+Logistic regression,pr,0.778075,0.524324
+Logistic regression,pr,0.778075,0.525271
+Logistic regression,pr,0.775401,0.524412
+Logistic regression,pr,0.775401,0.525362
+Logistic regression,pr,0.772727,0.524501
+Logistic regression,pr,0.772727,0.525455
+Logistic regression,pr,0.772727,0.526412
+Logistic regression,pr,0.772727,0.527372
+Logistic regression,pr,0.772727,0.528336
+Logistic regression,pr,0.770053,0.527473
+Logistic regression,pr,0.770053,0.52844
+Logistic regression,pr,0.770053,0.529412
+Logistic regression,pr,0.770053,0.530387
+Logistic regression,pr,0.770053,0.531365
+Logistic regression,pr,0.770053,0.532348
+Logistic regression,pr,0.770053,0.533333
+Logistic regression,pr,0.770053,0.534323
+Logistic regression,pr,0.770053,0.535316
+Logistic regression,pr,0.770053,0.536313
+Logistic regression,pr,0.770053,0.537313
+Logistic regression,pr,0.770053,0.538318
+Logistic regression,pr,0.770053,0.539326
+Logistic regression,pr,0.770053,0.540338
+Logistic regression,pr,0.770053,0.541353
+Logistic regression,pr,0.770053,0.542373
+Logistic regression,pr,0.770053,0.543396
+Logistic regression,pr,0.770053,0.544423
+Logistic regression,pr,0.770053,0.545455
+Logistic regression,pr,0.770053,0.54649
+Logistic regression,pr,0.76738,0.545627
+Logistic regression,pr,0.76738,0.546667
+Logistic regression,pr,0.76738,0.54771
+Logistic regression,pr,0.764706,0.546845
+Logistic regression,pr,0.764706,0.547893
+Logistic regression,pr,0.764706,0.548944
+Logistic regression,pr,0.764706,0.55
+Logistic regression,pr,0.764706,0.55106
+Logistic regression,pr,0.764706,0.552124
+Logistic regression,pr,0.764706,0.553191
+Logistic regression,pr,0.764706,0.554264
+Logistic regression,pr,0.764706,0.55534
+Logistic regression,pr,0.764706,0.55642
+Logistic regression,pr,0.764706,0.557505
+Logistic regression,pr,0.762032,0.556641
+Logistic regression,pr,0.762032,0.55773
+Logistic regression,pr,0.759358,0.556863
+Logistic regression,pr,0.759358,0.557957
+Logistic regression,pr,0.759358,0.559055
+Logistic regression,pr,0.759358,0.560158
+Logistic regression,pr,0.754011,0.558416
+Logistic regression,pr,0.754011,0.559524
+Logistic regression,pr,0.754011,0.560636
+Logistic regression,pr,0.751337,0.559761
+Logistic regression,pr,0.751337,0.560878
+Logistic regression,pr,0.751337,0.562
+Logistic regression,pr,0.751337,0.563126
+Logistic regression,pr,0.751337,0.564257
+Logistic regression,pr,0.751337,0.565392
+Logistic regression,pr,0.748663,0.564516
+Logistic regression,pr,0.748663,0.565657
+Logistic regression,pr,0.748663,0.566802
+Logistic regression,pr,0.745989,0.565923
+Logistic regression,pr,0.745989,0.567073
+Logistic regression,pr,0.743316,0.566191
+Logistic regression,pr,0.743316,0.567347
+Logistic regression,pr,0.743316,0.568507
+Logistic regression,pr,0.743316,0.569672
+Logistic regression,pr,0.743316,0.570842
+Logistic regression,pr,0.740642,0.569959
+Logistic regression,pr,0.740642,0.571134
+Logistic regression,pr,0.737968,0.570248
+Logistic regression,pr,0.737968,0.571429
+Logistic regression,pr,0.737968,0.572614
+Logistic regression,pr,0.737968,0.573805
+Logistic regression,pr,0.735294,0.572917
+Logistic regression,pr,0.73262,0.572025
+Logistic regression,pr,0.73262,0.573222
+Logistic regression,pr,0.729947,0.572327
+Logistic regression,pr,0.727273,0.571429
+Logistic regression,pr,0.724599,0.570526
+Logistic regression,pr,0.724599,0.57173
+Logistic regression,pr,0.721925,0.570825
+Logistic regression,pr,0.719251,0.569915
+Logistic regression,pr,0.719251,0.571125
+Logistic regression,pr,0.716578,0.570213
+Logistic regression,pr,0.716578,0.571429
+Logistic regression,pr,0.716578,0.57265
+Logistic regression,pr,0.716578,0.573876
+Logistic regression,pr,0.713904,0.572961
+Logistic regression,pr,0.713904,0.574194
+Logistic regression,pr,0.713904,0.575431
+Logistic regression,pr,0.71123,0.574514
+Logistic regression,pr,0.708556,0.573593
+Logistic regression,pr,0.708556,0.574837
+Logistic regression,pr,0.708556,0.576087
+Logistic regression,pr,0.705882,0.575163
+Logistic regression,pr,0.705882,0.576419
+Logistic regression,pr,0.703209,0.575492
+Logistic regression,pr,0.703209,0.576754
+Logistic regression,pr,0.700535,0.575824
+Logistic regression,pr,0.697861,0.57489
+Logistic regression,pr,0.695187,0.573951
+Logistic regression,pr,0.695187,0.575221
+Logistic regression,pr,0.695187,0.576497
+Logistic regression,pr,0.695187,0.577778
+Logistic regression,pr,0.695187,0.579065
+Logistic regression,pr,0.695187,0.580357
+Logistic regression,pr,0.695187,0.581655
+Logistic regression,pr,0.695187,0.58296
+Logistic regression,pr,0.695187,0.58427
+Logistic regression,pr,0.692513,0.583333
+Logistic regression,pr,0.692513,0.58465
+Logistic regression,pr,0.68984,0.58371
+Logistic regression,pr,0.687166,0.582766
+Logistic regression,pr,0.684492,0.581818
+Logistic regression,pr,0.681818,0.580866
+Logistic regression,pr,0.679144,0.579909
+Logistic regression,pr,0.679144,0.581236
+Logistic regression,pr,0.679144,0.582569
+Logistic regression,pr,0.679144,0.583908
+Logistic regression,pr,0.676471,0.582949
+Logistic regression,pr,0.673797,0.581986
+Logistic regression,pr,0.673797,0.583333
+Logistic regression,pr,0.673797,0.584687
+Logistic regression,pr,0.673797,0.586047
+Logistic regression,pr,0.671123,0.585082
+Logistic regression,pr,0.668449,0.584112
+Logistic regression,pr,0.665775,0.583138
+Logistic regression,pr,0.665775,0.584507
+Logistic regression,pr,0.663102,0.583529
+Logistic regression,pr,0.663102,0.584906
+Logistic regression,pr,0.663102,0.586288
+Logistic regression,pr,0.663102,0.587678
+Logistic regression,pr,0.660428,0.586698
+Logistic regression,pr,0.660428,0.588095
+Logistic regression,pr,0.660428,0.589499
+Logistic regression,pr,0.657754,0.588517
+Logistic regression,pr,0.65508,0.58753
+Logistic regression,pr,0.652406,0.586538
+Logistic regression,pr,0.652406,0.587952
+Logistic regression,pr,0.652406,0.589372
+Logistic regression,pr,0.649733,0.588378
+Logistic regression,pr,0.647059,0.587379
+Logistic regression,pr,0.647059,0.588808
+Logistic regression,pr,0.647059,0.590244
+Logistic regression,pr,0.644385,0.589242
+Logistic regression,pr,0.644385,0.590686
+Logistic regression,pr,0.644385,0.592138
+Logistic regression,pr,0.644385,0.593596
+Logistic regression,pr,0.644385,0.595062
+Logistic regression,pr,0.641711,0.594059
+Logistic regression,pr,0.641711,0.595533
+Logistic regression,pr,0.641711,0.597015
+Logistic regression,pr,0.641711,0.598504
+Logistic regression,pr,0.641711,0.6
+Logistic regression,pr,0.639037,0.598997
+Logistic regression,pr,0.636364,0.59799
+Logistic regression,pr,0.636364,0.599496
+Logistic regression,pr,0.636364,0.60101
+Logistic regression,pr,0.63369,0.6
+Logistic regression,pr,0.63369,0.601523
+Logistic regression,pr,0.63369,0.603053
+Logistic regression,pr,0.631016,0.602041
+Logistic regression,pr,0.631016,0.603581
+Logistic regression,pr,0.631016,0.605128
+Logistic regression,pr,0.628342,0.604113
+Logistic regression,pr,0.628342,0.60567
+Logistic regression,pr,0.628342,0.607235
+Logistic regression,pr,0.625668,0.606218
+Logistic regression,pr,0.625668,0.607792
+Logistic regression,pr,0.622995,0.606771
+Logistic regression,pr,0.622995,0.608355
+Logistic regression,pr,0.620321,0.60733
+Logistic regression,pr,0.620321,0.608924
+Logistic regression,pr,0.620321,0.610526
+Logistic regression,pr,0.620321,0.612137
+Logistic regression,pr,0.617647,0.611111
+Logistic regression,pr,0.617647,0.612732
+Logistic regression,pr,0.614973,0.611702
+Logistic regression,pr,0.614973,0.613333
+Logistic regression,pr,0.612299,0.612299
+Logistic regression,pr,0.612299,0.613941
+Logistic regression,pr,0.612299,0.615591
+Logistic regression,pr,0.609626,0.614555
+Logistic regression,pr,0.609626,0.616216
+Logistic regression,pr,0.606952,0.615176
+Logistic regression,pr,0.606952,0.616848
+Logistic regression,pr,0.606952,0.618529
+Logistic regression,pr,0.604278,0.617486
+Logistic regression,pr,0.601604,0.616438
+Logistic regression,pr,0.59893,0.615385
+Logistic regression,pr,0.59893,0.61708
+Logistic regression,pr,0.59893,0.618785
+Logistic regression,pr,0.59893,0.620499
+Logistic regression,pr,0.596257,0.619444
+Logistic regression,pr,0.596257,0.62117
+Logistic regression,pr,0.596257,0.622905
+Logistic regression,pr,0.596257,0.62465
+Logistic regression,pr,0.593583,0.623596
+Logistic regression,pr,0.593583,0.625352
+Logistic regression,pr,0.593583,0.627119
+Logistic regression,pr,0.593583,0.628895
+Logistic regression,pr,0.593583,0.630682
+Logistic regression,pr,0.593583,0.632479
+Logistic regression,pr,0.593583,0.634286
+Logistic regression,pr,0.590909,0.633238
+Logistic regression,pr,0.588235,0.632184
+Logistic regression,pr,0.588235,0.634006
+Logistic regression,pr,0.585561,0.632948
+Logistic regression,pr,0.585561,0.634783
+Logistic regression,pr,0.585561,0.636628
+Logistic regression,pr,0.585561,0.638484
+Logistic regression,pr,0.585561,0.640351
+Logistic regression,pr,0.582888,0.639296
+Logistic regression,pr,0.580214,0.638235
+Logistic regression,pr,0.57754,0.637168
+Logistic regression,pr,0.57754,0.639053
+Logistic regression,pr,0.57754,0.64095
+Logistic regression,pr,0.57754,0.642857
+Logistic regression,pr,0.57754,0.644776
+Logistic regression,pr,0.57754,0.646707
+Logistic regression,pr,0.57754,0.648649
+Logistic regression,pr,0.574866,0.64759
+Logistic regression,pr,0.572193,0.646526
+Logistic regression,pr,0.569519,0.645455
+Logistic regression,pr,0.569519,0.647416
+Logistic regression,pr,0.569519,0.64939
+Logistic regression,pr,0.569519,0.651376
+Logistic regression,pr,0.566845,0.650307
+Logistic regression,pr,0.564171,0.649231
+Logistic regression,pr,0.564171,0.651235
+Logistic regression,pr,0.564171,0.653251
+Logistic regression,pr,0.564171,0.65528
+Logistic regression,pr,0.561497,0.654206
+Logistic regression,pr,0.558824,0.653125
+Logistic regression,pr,0.558824,0.655172
+Logistic regression,pr,0.55615,0.654088
+Logistic regression,pr,0.553476,0.652997
+Logistic regression,pr,0.550802,0.651899
+Logistic regression,pr,0.550802,0.653968
+Logistic regression,pr,0.550802,0.656051
+Logistic regression,pr,0.550802,0.658147
+Logistic regression,pr,0.548128,0.657051
+Logistic regression,pr,0.545455,0.655949
+Logistic regression,pr,0.542781,0.654839
+Logistic regression,pr,0.542781,0.656958
+Logistic regression,pr,0.540107,0.655844
+Logistic regression,pr,0.537433,0.654723
+Logistic regression,pr,0.537433,0.656863
+Logistic regression,pr,0.537433,0.659016
+Logistic regression,pr,0.537433,0.661184
+Logistic regression,pr,0.537433,0.663366
+Logistic regression,pr,0.537433,0.665563
+Logistic regression,pr,0.537433,0.667774
+Logistic regression,pr,0.537433,0.67
+Logistic regression,pr,0.537433,0.672241
+Logistic regression,pr,0.534759,0.671141
+Logistic regression,pr,0.534759,0.673401
+Logistic regression,pr,0.534759,0.675676
+Logistic regression,pr,0.534759,0.677966
+Logistic regression,pr,0.532086,0.676871
+Logistic regression,pr,0.532086,0.679181
+Logistic regression,pr,0.532086,0.681507
+Logistic regression,pr,0.529412,0.680412
+Logistic regression,pr,0.526738,0.67931
+Logistic regression,pr,0.524064,0.678201
+Logistic regression,pr,0.524064,0.680556
+Logistic regression,pr,0.52139,0.679443
+Logistic regression,pr,0.518717,0.678322
+Logistic regression,pr,0.516043,0.677193
+Logistic regression,pr,0.516043,0.679577
+Logistic regression,pr,0.513369,0.678445
+Logistic regression,pr,0.510695,0.677305
+Logistic regression,pr,0.510695,0.679715
+Logistic regression,pr,0.508021,0.678571
+Logistic regression,pr,0.505348,0.677419
+Logistic regression,pr,0.505348,0.679856
+Logistic regression,pr,0.502674,0.6787
+Logistic regression,pr,0.502674,0.681159
+Logistic regression,pr,0.502674,0.683636
+Logistic regression,pr,0.5,0.682482
+Logistic regression,pr,0.5,0.684982
+Logistic regression,pr,0.497326,0.683824
+Logistic regression,pr,0.494652,0.682657
+Logistic regression,pr,0.491979,0.681481
+Logistic regression,pr,0.489305,0.680297
+Logistic regression,pr,0.486631,0.679104
+Logistic regression,pr,0.486631,0.681648
+Logistic regression,pr,0.486631,0.684211
+Logistic regression,pr,0.486631,0.686792
+Logistic regression,pr,0.483957,0.685606
+Logistic regression,pr,0.481283,0.684411
+Logistic regression,pr,0.47861,0.683206
+Logistic regression,pr,0.475936,0.681992
+Logistic regression,pr,0.475936,0.684615
+Logistic regression,pr,0.475936,0.687259
+Logistic regression,pr,0.475936,0.689922
+Logistic regression,pr,0.473262,0.688716
+Logistic regression,pr,0.470588,0.6875
+Logistic regression,pr,0.470588,0.690196
+Logistic regression,pr,0.467914,0.688976
+Logistic regression,pr,0.465241,0.687747
+Logistic regression,pr,0.462567,0.686508
+Logistic regression,pr,0.462567,0.689243
+Logistic regression,pr,0.459893,0.688
+Logistic regression,pr,0.459893,0.690763
+Logistic regression,pr,0.457219,0.689516
+Logistic regression,pr,0.454545,0.688259
+Logistic regression,pr,0.454545,0.691057
+Logistic regression,pr,0.454545,0.693878
+Logistic regression,pr,0.451872,0.692623
+Logistic regression,pr,0.449198,0.691358
+Logistic regression,pr,0.449198,0.694215
+Logistic regression,pr,0.446524,0.692946
+Logistic regression,pr,0.446524,0.695833
+Logistic regression,pr,0.44385,0.694561
+Logistic regression,pr,0.441176,0.693277
+Logistic regression,pr,0.441176,0.696203
+Logistic regression,pr,0.438503,0.694915
+Logistic regression,pr,0.438503,0.697872
+Logistic regression,pr,0.435829,0.696581
+Logistic regression,pr,0.433155,0.695279
+Logistic regression,pr,0.433155,0.698276
+Logistic regression,pr,0.433155,0.701299
+Logistic regression,pr,0.433155,0.704348
+Logistic regression,pr,0.430481,0.703057
+Logistic regression,pr,0.427807,0.701754
+Logistic regression,pr,0.427807,0.704846
+Logistic regression,pr,0.425134,0.70354
+Logistic regression,pr,0.425134,0.706667
+Logistic regression,pr,0.42246,0.705357
+Logistic regression,pr,0.419786,0.704036
+Logistic regression,pr,0.417112,0.702703
+Logistic regression,pr,0.417112,0.705882
+Logistic regression,pr,0.417112,0.709091
+Logistic regression,pr,0.417112,0.712329
+Logistic regression,pr,0.414439,0.711009
+Logistic regression,pr,0.411765,0.709677
+Logistic regression,pr,0.409091,0.708333
+Logistic regression,pr,0.409091,0.711628
+Logistic regression,pr,0.406417,0.71028
+Logistic regression,pr,0.406417,0.713615
+Logistic regression,pr,0.406417,0.716981
+Logistic regression,pr,0.406417,0.720379
+Logistic regression,pr,0.403743,0.719048
+Logistic regression,pr,0.403743,0.722488
+Logistic regression,pr,0.40107,0.721154
+Logistic regression,pr,0.398396,0.719807
+Logistic regression,pr,0.395722,0.718447
+Logistic regression,pr,0.393048,0.717073
+Logistic regression,pr,0.390374,0.715686
+Logistic regression,pr,0.390374,0.719212
+Logistic regression,pr,0.390374,0.722772
+Logistic regression,pr,0.387701,0.721393
+Logistic regression,pr,0.385027,0.72
+Logistic regression,pr,0.382353,0.718593
+Logistic regression,pr,0.379679,0.717172
+Logistic regression,pr,0.377005,0.715736
+Logistic regression,pr,0.377005,0.719388
+Logistic regression,pr,0.377005,0.723077
+Logistic regression,pr,0.374332,0.721649
+Logistic regression,pr,0.374332,0.725389
+Logistic regression,pr,0.371658,0.723958
+Logistic regression,pr,0.368984,0.722513
+Logistic regression,pr,0.36631,0.721053
+Logistic regression,pr,0.363636,0.719577
+Logistic regression,pr,0.363636,0.723404
+Logistic regression,pr,0.360963,0.721925
+Logistic regression,pr,0.360963,0.725806
+Logistic regression,pr,0.360963,0.72973
+Logistic regression,pr,0.360963,0.733696
+Logistic regression,pr,0.360963,0.737705
+Logistic regression,pr,0.358289,0.736264
+Logistic regression,pr,0.358289,0.740331
+Logistic regression,pr,0.355615,0.738889
+Logistic regression,pr,0.352941,0.73743
+Logistic regression,pr,0.352941,0.741573
+Logistic regression,pr,0.350267,0.740113
+Logistic regression,pr,0.347594,0.738636
+Logistic regression,pr,0.34492,0.737143
+Logistic regression,pr,0.34492,0.741379
+Logistic regression,pr,0.34492,0.745665
+Logistic regression,pr,0.342246,0.744186
+Logistic regression,pr,0.339572,0.74269
+Logistic regression,pr,0.336898,0.741176
+Logistic regression,pr,0.334225,0.739645
+Logistic regression,pr,0.331551,0.738095
+Logistic regression,pr,0.328877,0.736527
+Logistic regression,pr,0.326203,0.73494
+Logistic regression,pr,0.326203,0.739394
+Logistic regression,pr,0.323529,0.737805
+Logistic regression,pr,0.320856,0.736196
+Logistic regression,pr,0.318182,0.734568
+Logistic regression,pr,0.318182,0.73913
+Logistic regression,pr,0.318182,0.74375
+Logistic regression,pr,0.315508,0.742138
+Logistic regression,pr,0.312834,0.740506
+Logistic regression,pr,0.31016,0.738854
+Logistic regression,pr,0.31016,0.74359
+Logistic regression,pr,0.31016,0.748387
+Logistic regression,pr,0.31016,0.753247
+Logistic regression,pr,0.31016,0.75817
+Logistic regression,pr,0.31016,0.763158
+Logistic regression,pr,0.307487,0.761589
+Logistic regression,pr,0.304813,0.76
+Logistic regression,pr,0.304813,0.765101
+Logistic regression,pr,0.302139,0.763514
+Logistic regression,pr,0.299465,0.761905
+Logistic regression,pr,0.296791,0.760274
+Logistic regression,pr,0.294118,0.758621
+Logistic regression,pr,0.291444,0.756944
+Logistic regression,pr,0.291444,0.762238
+Logistic regression,pr,0.291444,0.767606
+Logistic regression,pr,0.291444,0.77305
+Logistic regression,pr,0.291444,0.778571
+Logistic regression,pr,0.28877,0.776978
+Logistic regression,pr,0.28877,0.782609
+Logistic regression,pr,0.28877,0.788321
+Logistic regression,pr,0.28877,0.794118
+Logistic regression,pr,0.28877,0.8
+Logistic regression,pr,0.286096,0.798507
+Logistic regression,pr,0.283422,0.796992
+Logistic regression,pr,0.280749,0.795455
+Logistic regression,pr,0.278075,0.793893
+Logistic regression,pr,0.275401,0.792308
+Logistic regression,pr,0.275401,0.79845
+Logistic regression,pr,0.275401,0.804688
+Logistic regression,pr,0.272727,0.80315
+Logistic regression,pr,0.270053,0.801587
+Logistic regression,pr,0.26738,0.8
+Logistic regression,pr,0.264706,0.798387
+Logistic regression,pr,0.262032,0.796748
+Logistic regression,pr,0.262032,0.803279
+Logistic regression,pr,0.262032,0.809917
+Logistic regression,pr,0.259358,0.808333
+Logistic regression,pr,0.259358,0.815126
+Logistic regression,pr,0.259358,0.822034
+Logistic regression,pr,0.256684,0.820513
+Logistic regression,pr,0.254011,0.818966
+Logistic regression,pr,0.251337,0.817391
+Logistic regression,pr,0.248663,0.815789
+Logistic regression,pr,0.245989,0.814159
+Logistic regression,pr,0.245989,0.821429
+Logistic regression,pr,0.243316,0.81982
+Logistic regression,pr,0.243316,0.827273
+Logistic regression,pr,0.243316,0.834862
+Logistic regression,pr,0.240642,0.833333
+Logistic regression,pr,0.237968,0.831776
+Logistic regression,pr,0.237968,0.839623
+Logistic regression,pr,0.237968,0.847619
+Logistic regression,pr,0.235294,0.846154
+Logistic regression,pr,0.23262,0.84466
+Logistic regression,pr,0.229947,0.843137
+Logistic regression,pr,0.227273,0.841584
+Logistic regression,pr,0.224599,0.84
+Logistic regression,pr,0.221925,0.838384
+Logistic regression,pr,0.219251,0.836735
+Logistic regression,pr,0.216578,0.835052
+Logistic regression,pr,0.213904,0.833333
+Logistic regression,pr,0.21123,0.831579
+Logistic regression,pr,0.208556,0.829787
+Logistic regression,pr,0.208556,0.83871
+Logistic regression,pr,0.205882,0.836957
+Logistic regression,pr,0.203209,0.835165
+Logistic regression,pr,0.203209,0.844444
+Logistic regression,pr,0.200535,0.842697
+Logistic regression,pr,0.197861,0.840909
+Logistic regression,pr,0.195187,0.83908
+Logistic regression,pr,0.192513,0.837209
+Logistic regression,pr,0.18984,0.835294
+Logistic regression,pr,0.187166,0.833333
+Logistic regression,pr,0.184492,0.831325
+Logistic regression,pr,0.181818,0.829268
+Logistic regression,pr,0.179144,0.82716
+Logistic regression,pr,0.176471,0.825
+Logistic regression,pr,0.173797,0.822785
+Logistic regression,pr,0.171123,0.820513
+Logistic regression,pr,0.168449,0.818182
+Logistic regression,pr,0.165775,0.815789
+Logistic regression,pr,0.163102,0.813333
+Logistic regression,pr,0.160428,0.810811
+Logistic regression,pr,0.157754,0.808219
+Logistic regression,pr,0.15508,0.805556
+Logistic regression,pr,0.152406,0.802817
+Logistic regression,pr,0.149733,0.8
+Logistic regression,pr,0.147059,0.797101
+Logistic regression,pr,0.147059,0.808824
+Logistic regression,pr,0.147059,0.820896
+Logistic regression,pr,0.144385,0.818182
+Logistic regression,pr,0.141711,0.815385
+Logistic regression,pr,0.141711,0.828125
+Logistic regression,pr,0.141711,0.84127
+Logistic regression,pr,0.139037,0.83871
+Logistic regression,pr,0.136364,0.836066
+Logistic regression,pr,0.136364,0.85
+Logistic regression,pr,0.13369,0.847458
+Logistic regression,pr,0.131016,0.844828
+Logistic regression,pr,0.128342,0.842105
+Logistic regression,pr,0.125668,0.839286
+Logistic regression,pr,0.122995,0.836364
+Logistic regression,pr,0.120321,0.833333
+Logistic regression,pr,0.117647,0.830189
+Logistic regression,pr,0.114973,0.826923
+Logistic regression,pr,0.112299,0.84
+Logistic regression,pr,0.109626,0.836735
+Logistic regression,pr,0.106952,0.833333
+Logistic regression,pr,0.104278,0.829787
+Logistic regression,pr,0.104278,0.847826
+Logistic regression,pr,0.104278,0.866667
+Logistic regression,pr,0.101604,0.863636
+Logistic regression,pr,0.09893,0.860465
+Logistic regression,pr,0.096257,0.857143
+Logistic regression,pr,0.093583,0.853659
+Logistic regression,pr,0.090909,0.85
+Logistic regression,pr,0.088235,0.846154
+Logistic regression,pr,0.085561,0.842105
+Logistic regression,pr,0.085561,0.864865
+Logistic regression,pr,0.085561,0.888889
+Logistic regression,pr,0.082888,0.885714
+Logistic regression,pr,0.080214,0.882353
+Logistic regression,pr,0.07754,0.878788
+Logistic regression,pr,0.074866,0.875
+Logistic regression,pr,0.072193,0.870968
+Logistic regression,pr,0.069519,0.866667
+Logistic regression,pr,0.066845,0.862069
+Logistic regression,pr,0.064171,0.857143
+Logistic regression,pr,0.061497,0.851852
+Logistic regression,pr,0.058824,0.846154
+Logistic regression,pr,0.058824,0.88
+Logistic regression,pr,0.05615,0.875
+Logistic regression,pr,0.05615,0.913043
+Logistic regression,pr,0.053476,0.909091
+Logistic regression,pr,0.050802,0.904762
+Logistic regression,pr,0.048128,0.9
+Logistic regression,pr,0.045455,0.894737
+Logistic regression,pr,0.042781,0.888889
+Logistic regression,pr,0.040107,0.882353
+Logistic regression,pr,0.037433,0.875
+Logistic regression,pr,0.034759,0.866667
+Logistic regression,pr,0.032086,0.857143
+Logistic regression,pr,0.029412,0.846154
+Logistic regression,pr,0.026738,0.833333
+Logistic regression,pr,0.026738,0.909091
+Logistic regression,pr,0.024064,0.9
+Logistic regression,pr,0.024064,1.0
+Logistic regression,pr,0.02139,1.0
+Logistic regression,pr,0.018717,1.0
+Logistic regression,pr,0.016043,1.0
+Logistic regression,pr,0.013369,1.0
+Logistic regression,pr,0.010695,1.0
+Logistic regression,pr,0.008021,1.0
+Logistic regression,pr,0.005348,1.0
+Logistic regression,pr,0.002674,1.0
+Existing random forest,roc,0.0,0.0
+Existing random forest,roc,0.000966,0.008021
+Existing random forest,roc,0.000966,0.016043
+Existing random forest,roc,0.000966,0.018717
+Existing random forest,roc,0.001932,0.02139
+Existing random forest,roc,0.002899,0.037433
+Existing random forest,roc,0.003865,0.042781
+Existing random forest,roc,0.003865,0.05615
+Existing random forest,roc,0.004831,0.069519
+Existing random forest,roc,0.004831,0.072193
+Existing random forest,roc,0.006763,0.07754
+Existing random forest,roc,0.007729,0.082888
+Existing random forest,roc,0.008696,0.082888
+Existing random forest,roc,0.008696,0.093583
+Existing random forest,roc,0.01256,0.093583
+Existing random forest,roc,0.013527,0.101604
+Existing random forest,roc,0.014493,0.106952
+Existing random forest,roc,0.014493,0.120321
+Existing random forest,roc,0.016425,0.128342
+Existing random forest,roc,0.017391,0.131016
+Existing random forest,roc,0.017391,0.147059
+Existing random forest,roc,0.017391,0.163102
+Existing random forest,roc,0.017391,0.179144
+Existing random forest,roc,0.017391,0.187166
+Existing random forest,roc,0.018357,0.200535
+Existing random forest,roc,0.019324,0.21123
+Existing random forest,roc,0.021256,0.224599
+Existing random forest,roc,0.023188,0.229947
+Existing random forest,roc,0.024155,0.235294
+Existing random forest,roc,0.028019,0.251337
+Existing random forest,roc,0.028986,0.251337
+Existing random forest,roc,0.03285,0.259358
+Existing random forest,roc,0.035749,0.26738
+Existing random forest,roc,0.038647,0.278075
+Existing random forest,roc,0.04058,0.28877
+Existing random forest,roc,0.046377,0.296791
+Existing random forest,roc,0.052174,0.312834
+Existing random forest,roc,0.05314,0.320856
+Existing random forest,roc,0.05314,0.323529
+Existing random forest,roc,0.056039,0.334225
+Existing random forest,roc,0.06087,0.34492
+Existing random forest,roc,0.061836,0.360963
+Existing random forest,roc,0.064734,0.371658
+Existing random forest,roc,0.0657,0.374332
+Existing random forest,roc,0.072464,0.385027
+Existing random forest,roc,0.075362,0.393048
+Existing random forest,roc,0.077295,0.414439
+Existing random forest,roc,0.080193,0.42246
+Existing random forest,roc,0.084058,0.441176
+Existing random forest,roc,0.088889,0.446524
+Existing random forest,roc,0.089855,0.446524
+Existing random forest,roc,0.090821,0.451872
+Existing random forest,roc,0.092754,0.465241
+Existing random forest,roc,0.099517,0.483957
+Existing random forest,roc,0.10628,0.494652
+Existing random forest,roc,0.116908,0.508021
+Existing random forest,roc,0.121739,0.518717
+Existing random forest,roc,0.125604,0.52139
+Existing random forest,roc,0.125604,0.524064
+Existing random forest,roc,0.133333,0.529412
+Existing random forest,roc,0.135266,0.542781
+Existing random forest,roc,0.140097,0.55615
+Existing random forest,roc,0.145894,0.561497
+Existing random forest,roc,0.152657,0.580214
+Existing random forest,roc,0.161353,0.593583
+Existing random forest,roc,0.175845,0.601604
+Existing random forest,roc,0.181643,0.614973
+Existing random forest,roc,0.182609,0.614973
+Existing random forest,roc,0.188406,0.628342
+Existing random forest,roc,0.195169,0.639037
+Existing random forest,roc,0.2,0.647059
+Existing random forest,roc,0.205797,0.663102
+Existing random forest,roc,0.209662,0.671123
+Existing random forest,roc,0.210628,0.671123
+Existing random forest,roc,0.219324,0.695187
+Existing random forest,roc,0.228986,0.71123
+Existing random forest,roc,0.239614,0.724599
+Existing random forest,roc,0.246377,0.735294
+Existing random forest,roc,0.247343,0.735294
+Existing random forest,roc,0.254106,0.751337
+Existing random forest,roc,0.261836,0.756684
+Existing random forest,roc,0.262802,0.756684
+Existing random forest,roc,0.270531,0.76738
+Existing random forest,roc,0.284058,0.772727
+Existing random forest,roc,0.295652,0.778075
+Existing random forest,roc,0.30628,0.791444
+Existing random forest,roc,0.307246,0.791444
+Existing random forest,roc,0.31401,0.799465
+Existing random forest,roc,0.320773,0.818182
+Existing random forest,roc,0.330435,0.826203
+Existing random forest,roc,0.343961,0.842246
+Existing random forest,roc,0.354589,0.858289
+Existing random forest,roc,0.355556,0.858289
+Existing random forest,roc,0.36715,0.863636
+Existing random forest,roc,0.37971,0.86631
+Existing random forest,roc,0.399034,0.871658
+Existing random forest,roc,0.406763,0.871658
+Existing random forest,roc,0.407729,0.871658
+Existing random forest,roc,0.418357,0.882353
+Existing random forest,roc,0.439614,0.890374
+Existing random forest,roc,0.44058,0.890374
+Existing random forest,roc,0.463768,0.893048
+Existing random forest,roc,0.484058,0.911765
+Existing random forest,roc,0.484058,0.917112
+Existing random forest,roc,0.508213,0.925134
+Existing random forest,roc,0.508213,0.930481
+Existing random forest,roc,0.529469,0.935829
+Existing random forest,roc,0.545894,0.935829
+Existing random forest,roc,0.571981,0.949198
+Existing random forest,roc,0.572947,0.949198
+Existing random forest,roc,0.596135,0.949198
+Existing random forest,roc,0.597101,0.949198
+Existing random forest,roc,0.627053,0.957219
+Existing random forest,roc,0.670531,0.973262
+Existing random forest,roc,0.671498,0.973262
+Existing random forest,roc,0.704348,0.986631
+Existing random forest,roc,0.757488,0.991979
+Existing random forest,roc,0.81256,0.997326
+Existing random forest,roc,1.0,1.0
+Existing random forest,pr,1.0,0.265436
+Existing random forest,pr,0.997326,0.307249
+Existing random forest,pr,0.991979,0.321212
+Existing random forest,pr,0.986631,0.336066
+Existing random forest,pr,0.973262,0.34372
+Existing random forest,pr,0.973262,0.344045
+Existing random forest,pr,0.957219,0.355511
+Existing random forest,pr,0.949198,0.364851
+Existing random forest,pr,0.949198,0.365226
+Existing random forest,pr,0.949198,0.374473
+Existing random forest,pr,0.949198,0.374868
+Existing random forest,pr,0.935829,0.382514
+Existing random forest,pr,0.935829,0.389755
+Existing random forest,pr,0.930481,0.398169
+Existing random forest,pr,0.927807,0.39748
+Existing random forest,pr,0.925134,0.396789
+Existing random forest,pr,0.917112,0.406398
+Existing random forest,pr,0.914439,0.405694
+Existing random forest,pr,0.911765,0.404988
+Existing random forest,pr,0.893048,0.410319
+Existing random forest,pr,0.890374,0.422053
+Existing random forest,pr,0.890374,0.422589
+Existing random forest,pr,0.882353,0.432503
+Existing random forest,pr,0.871658,0.435829
+Existing random forest,pr,0.871658,0.436412
+Existing random forest,pr,0.871658,0.441137
+Existing random forest,pr,0.86631,0.451883
+Existing random forest,pr,0.863636,0.459459
+Existing random forest,pr,0.858289,0.465893
+Existing random forest,pr,0.858289,0.46657
+Existing random forest,pr,0.842246,0.469449
+Existing random forest,pr,0.826203,0.474654
+Existing random forest,pr,0.818182,0.479624
+Existing random forest,pr,0.799465,0.479167
+Existing random forest,pr,0.791444,0.482085
+Existing random forest,pr,0.791444,0.482871
+Existing random forest,pr,0.778075,0.487437
+Existing random forest,pr,0.772727,0.495712
+Existing random forest,pr,0.76738,0.506173
+Existing random forest,pr,0.756684,0.50991
+Existing random forest,pr,0.756684,0.51083
+Existing random forest,pr,0.751337,0.516544
+Existing random forest,pr,0.735294,0.517891
+Existing random forest,pr,0.735294,0.518868
+Existing random forest,pr,0.724599,0.522158
+Existing random forest,pr,0.71123,0.528827
+Existing random forest,pr,0.695187,0.533881
+Existing random forest,pr,0.671123,0.535181
+Existing random forest,pr,0.671123,0.536325
+Existing random forest,pr,0.663102,0.537961
+Existing random forest,pr,0.647059,0.538976
+Existing random forest,pr,0.639037,0.54195
+Existing random forest,pr,0.628342,0.546512
+Existing random forest,pr,0.614973,0.548926
+Existing random forest,pr,0.614973,0.550239
+Existing random forest,pr,0.601604,0.552826
+Existing random forest,pr,0.593583,0.570694
+Existing random forest,pr,0.580214,0.578667
+Existing random forest,pr,0.561497,0.581717
+Existing random forest,pr,0.55615,0.589235
+Existing random forest,pr,0.542781,0.591837
+Existing random forest,pr,0.529412,0.589286
+Existing random forest,pr,0.524064,0.601227
+Existing random forest,pr,0.52139,0.6
+Existing random forest,pr,0.518717,0.60625
+Existing random forest,pr,0.508021,0.610932
+Existing random forest,pr,0.494652,0.627119
+Existing random forest,pr,0.483957,0.637324
+Existing random forest,pr,0.465241,0.644444
+Existing random forest,pr,0.451872,0.642586
+Existing random forest,pr,0.446524,0.642308
+Existing random forest,pr,0.446524,0.644788
+Existing random forest,pr,0.441176,0.654762
+Existing random forest,pr,0.42246,0.655602
+Existing random forest,pr,0.414439,0.659574
+Existing random forest,pr,0.393048,0.653333
+Existing random forest,pr,0.385027,0.657534
+Existing random forest,pr,0.374332,0.673077
+Existing random forest,pr,0.371658,0.674757
+Existing random forest,pr,0.360963,0.678392
+Existing random forest,pr,0.34492,0.671875
+Existing random forest,pr,0.334225,0.68306
+Existing random forest,pr,0.323529,0.6875
+Existing random forest,pr,0.320856,0.685714
+Existing random forest,pr,0.312834,0.684211
+Existing random forest,pr,0.296791,0.698113
+Existing random forest,pr,0.28877,0.72
+Existing random forest,pr,0.278075,0.722222
+Existing random forest,pr,0.26738,0.729927
+Existing random forest,pr,0.259358,0.740458
+Existing random forest,pr,0.251337,0.758065
+Existing random forest,pr,0.251337,0.764228
+Existing random forest,pr,0.235294,0.778761
+Existing random forest,pr,0.229947,0.781818
+Existing random forest,pr,0.224599,0.792453
+Existing random forest,pr,0.21123,0.79798
+Existing random forest,pr,0.200535,0.797872
+Existing random forest,pr,0.187166,0.795455
+Existing random forest,pr,0.179144,0.788235
+Existing random forest,pr,0.163102,0.772152
+Existing random forest,pr,0.15508,0.763158
+Existing random forest,pr,0.147059,0.753425
+Existing random forest,pr,0.131016,0.731343
+Existing random forest,pr,0.128342,0.738462
+Existing random forest,pr,0.120321,0.75
+Existing random forest,pr,0.106952,0.727273
+Existing random forest,pr,0.101604,0.730769
+Existing random forest,pr,0.093583,0.729167
+Existing random forest,pr,0.093583,0.795455
+Existing random forest,pr,0.082888,0.775
+Existing random forest,pr,0.082888,0.794872
+Existing random forest,pr,0.07754,0.805556
+Existing random forest,pr,0.072193,0.84375
+Existing random forest,pr,0.069519,0.83871
+Existing random forest,pr,0.05615,0.84
+Existing random forest,pr,0.042781,0.8
+Existing random forest,pr,0.037433,0.823529
+Existing random forest,pr,0.02139,0.8
+Existing random forest,pr,0.018717,0.875
+Existing random forest,pr,0.016043,0.857143
+Existing random forest,pr,0.008021,0.75

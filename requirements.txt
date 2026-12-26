@@ -1,0 +1,11 @@
+# Runtime: dashboard and scoring. Streamlit Community Cloud installs this file.
+# scikit-learn is pinned because the saved model and the baseline reproduction
+# depend on it: 1.10, for example, samples class-weighted random forests
+# differently.
+numpy==2.5.5
+pandas==3.1.2
+plotly==7.3.0
+PyYAML==6.0.5
+scikit-learn==1.8.0
+skops==0.16.0
+streamlit==1.69.0

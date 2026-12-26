@@ -1,0 +1,21 @@
+[server]
+maxUploadSize = 10            # MB
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = "none"     # never show stack traces with customer data
+toolbarMode = "viewer"
+
+[theme]
+base = "light"
+primaryColor = "#2370cd"
+backgroundColor = "#f9f9f9"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#191919"
+borderColor = "#e7e7e7"
+baseRadius = "8px"
+showWidgetBorder = true
+font = "sans-serif"
