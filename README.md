@@ -153,6 +153,16 @@ Settings are in `config/config.yaml`. With the pinned packages the metrics are r
 
 The model is saved with [skops](https://skops.readthedocs.io) instead of pickle, because opening a pickle file can run arbitrary code. The app also checks the file's SHA-256 before loading it.
 
+## SQL tables
+
+`sql_data.sql` loads the CSV into MySQL 8 and splits it into `customers`, `services` and `billing`, linked by customer ID, for use in Power BI or Tableau. The `customer_churn` view joins them again, and its CSV export can be scored with `scripts/predict.py`.
+
+```bash
+mysql --local-infile=1 -u <user> -p < sql_data.sql
+```
+
+The script drops and rebuilds its own tables in `telco_project_db`. The server must allow local files (`SET GLOBAL local_infile = 1;`).
+
 ## Testing
 
 ```bash
@@ -160,7 +170,7 @@ pytest
 ruff check .
 ```
 
-Tests cover preprocessing, schema validation, inference, thresholds, batch scoring, CSV export, invalid input and every dashboard page. They use the saved model and take seconds. GitHub Actions runs them on Python 3.12 and 3.13.
+Tests cover preprocessing, schema validation, inference, thresholds, batch scoring, CSV export, invalid input and every dashboard page. They also check that the SQL script covers every dataset column. They use the saved model and take seconds. GitHub Actions runs them on Python 3.12 and 3.13.
 
 ## Deployment
 
@@ -186,7 +196,7 @@ models/                 saved model and metadata
 notebooks/              analysis notebook
 reports/                metrics, tables and figures written by training
 scripts/                train.py, predict.py, reproduce_baseline.py
-sql_data.sql            original SQL for splitting the data into tables
+sql_data.sql            MySQL script: customers, services and billing tables
 src/churn/              shared library code
 tests/                  test suite
 ```
